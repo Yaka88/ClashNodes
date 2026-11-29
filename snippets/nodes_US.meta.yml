@@ -1,50 +1,30 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: '!!str 92aee92130b46fe2'
-  server: 6bf329t.nl22.h1clayd.shop
-  servername: 6bf329t.nl22.h1clayd.shop
+- name: '美国+V2CROSS.COM #2'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  sni: mother-earth.fyi
   tls: false
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  type: hysteria2
+- name: '美国+V2CROSS.COM #1'
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  port: 443
+  server: 135.126.21.107
+  sni: de2-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
   name: 美国+Xerox
   network: tcp
   port: 443
   reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: '!!str 92aee92130b46fe2'
-  server: 13.141.36.43
-  servername: 6bf329t.nl18.h1clayd.click
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: '!!str 361d0dd59c70516f'
+  server: 13.141.36.10
+  servername: 5d0319t.nl7.h1clayd.click
   tls: false
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: '美国+V2CROSS.COM #1'
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.106
-  skip-cert-verify: true
-  sni: de1-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-- name: 美国+CloudFlare节点
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: '%2Fxiron'
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
