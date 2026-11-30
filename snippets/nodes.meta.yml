@@ -1,4 +1,33 @@
 proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '西班牙+V2CROSS.COM #1'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
+    short-id: 'e7cffac9f8cfb434'
+  server: 196.196.149.80
+  servername: b3cd32g.es1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  ws-opts:
+    headers:
+      Host: 7aa271t.es1.h1clayd.click
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 塞舌尔+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: '42426c882c5fcd41'
+  server: 196.199.122.2
+  servername: 7aa271t.es1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - alpn:
   - h3
   name: 美国+V2CROSS.COM
@@ -11,98 +40,30 @@ proxies:
   type: hysteria2
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 塞舌尔+V2CROSS.COM
-  port: 8443
-  server: 196.198.111.166
-  servername: usr-6b09ce88-api-v3.alcors.net
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- flow: xtls-rprx-vision
-  name: '塞舌尔+V2CROSS.COM #1'
+  name: 美国+Xerox
   network: tcp
   port: 443
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: '42426c882c5fcd41'
-  server: 196.199.122.2
-  servername: 7aa271t.es1.h1clayd.click
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: '92aee92130b46fe2'
+  server: 6bf329t.nl18.h1clayd.click
+  servername: 6bf329t.nl18.h1clayd.click
   tls: false
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  ws-opts:
-    headers:
-      Host: 7aa271t.es1.h1clayd.click
-- client-fingerprint: qq
-  name: '英国+伦敦南岸大学 #1'
-  network: tcp
-  port: 443
-  server: 136.148.83.71
-  servername: wccfu-ru-79dc.my-fade.cloud
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 巴西+V2CROSS.COM
+  name: '英国+V2CROSS.COM #2'
   network: tcp
   port: 443
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: '8f3c6e2a1b5d4f09'
-  server: 177.3.221.248
-  servername: tradingview.com
+    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
+    short-id: '4ff31b18d1bd8227'
+  server: 2.26.251.236
+  servername: mental-deprivation.ru
   tls: false
   type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- flow: xtls-rprx-vision
-  name: 台湾省台北市+中华电信
-  network: tcp
-  port: 54075
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: 'fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: false
-  type: vless
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-- flow: xtls-rprx-vision
-  name: '塞舌尔+V2CROSS.COM #2'
-  port: 8443
-  server: 196.240.125.12
-  servername: api-v2-6b09ce88.vmagnum.win
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- flow: xtls-rprx-vision
-  name: '西班牙+V2CROSS.COM #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: '42426c882c5fcd41'
-  server: 196.196.149.80
-  servername: 7aa271t.es1.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- client-fingerprint: firefox
-  name: 爱沙尼亚+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: '361d0dd59c70516f'
-  server: 196.196.148.85
-  servername: 5d0319t.nl7.h1clayd.click
-  tls: false
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  ws-opts:
-    headers:
-      Host: 5d0319t.nl7.h1clayd.click
-    path: '%2F'
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '爱沙尼亚+V2CROSS.COM #1'
@@ -116,6 +77,91 @@ proxies:
   tls: false
   type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  ws-opts:
+    headers:
+      Host: 8a2e72t.nl20.h1clayd.shop
+    path: '%2F'
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  name: 多米尼加+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 181.36.229.212
+  servername: 1.proxy2.us.ci.
+  tls: true
+  type: vless
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+    path: '%2F%3Fed%3D2560'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '塞舌尔+V2CROSS.COM #1'
+  port: 8443
+  server: 196.198.111.166
+  servername: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '西班牙+V2CROSS.COM #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+    short-id: '42426c882c5fcd41'
+  server: 196.196.149.81
+  servername: 7aa271t.es1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  ws-opts:
+    headers:
+      Host: 7aa271t.es1.h1clayd.click
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 443
+  server: 14f7f5f0.mrbl69black.pages.dev
+  servername: 14f7f5f0.mrbl69black.pages.dev
+  tls: true
+  type: vless
+  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
+  ws-opts:
+    headers:
+      Host: 14f7f5f0.mrbl69black.pages.dev
+    path: '%2F'
+- name: '美国+V2CROSS.COM #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '美国+V2CROSS.COM #2'
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  port: 443
+  server: 135.126.21.107
+  skip-cert-verify: true
+  sni: de2-balance.rezproffx.ru
+  tls: false
+  type: hysteria2
+- flow: xtls-rprx-vision
+  name: 台湾省台北市+中华电信
+  network: tcp
+  port: 54075
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: 'fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: false
+  type: vless
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -197,22 +243,6 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: 日本4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: '772bef67'
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
   name: 新加坡2|@ripaojiedian
   network: ws
   port: 443
@@ -245,22 +275,6 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: '4206512a'
-  server: 172.233.142.149
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
   name: 新加坡|@ripaojiedian
   network: ws
   port: 443
@@ -272,6 +286,22 @@ proxies:
   tls: false
   type: vless
   uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: '4206512a'
+  server: 172.233.142.149
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -295,28 +325,42 @@ proxies:
 - flow: ''
   name: 香港|@ripaojiedian
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   tls: true
   type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
     path: '%2F'
-- flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
-  network: tcp
-  port: 28418
-  reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: 'ddd21e20'
-  server: 38.207.172.59
-  servername: op.gg
-  tls: false
+- flow: ''
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 8443
+  server: 140.245.78.119
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
   type: vless
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: '%2F'
+- flow: ''
+  name: TG频道|@ripaojiedian
+  network: ws
+  port: 443
+  server: 172.64.148.69
+  servername: senflarelink-node-h4pioc.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-h4pioc.pages.dev
+    path: '%2F'
 - alpn:
   - ''
   flow: xtls-rprx-vision
