@@ -1,17 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 台湾省台北市+中华电信
-  network: tcp
-  port: 54075
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: false
-  type: vless
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
 - alpn:
   - ''
   client-fingerprint: chrome

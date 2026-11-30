@@ -1,167 +1,61 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '西班牙+V2CROSS.COM #1'
-  network: grpc
+- client-fingerprint: qq
+  name: 英国+伦敦南岸大学
+  network: tcp
   port: 443
-  reality-opts:
-    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
-    short-id: 'e7cffac9f8cfb434'
-  server: 196.196.149.80
-  servername: b3cd32g.es1.h1clayd.click
-  tls: false
+  server: 136.148.83.71
+  servername: wccfu-ru-79dc.my-fade.cloud
+  tls: true
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: 00000000-0000-0001-0000-000000000000
   ws-opts:
-    headers:
-      Host: 7aa271t.es1.h1clayd.click
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 塞舌尔+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: '42426c882c5fcd41'
-  server: 196.199.122.2
-  servername: 7aa271t.es1.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- alpn:
-  - h3
-  name: 美国+V2CROSS.COM
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国+Xerox
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: '92aee92130b46fe2'
-  server: 6bf329t.nl18.h1clayd.click
-  servername: 6bf329t.nl18.h1clayd.click
-  tls: false
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '英国+V2CROSS.COM #2'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: '4ff31b18d1bd8227'
-  server: 2.26.251.236
-  servername: mental-deprivation.ru
-  tls: false
-  type: vless
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '爱沙尼亚+V2CROSS.COM #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: '8d0d0679f42ffd98'
-  server: 196.196.148.76
-  servername: 8a2e72t.nl20.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  ws-opts:
-    headers:
-      Host: 8a2e72t.nl20.h1clayd.shop
     path: '%2F'
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  name: 多米尼加+V2CROSS.COM
-  network: ws
-  port: 443
-  server: 181.36.229.212
-  servername: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-    path: '%2F%3Fed%3D2560'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '塞舌尔+V2CROSS.COM #1'
-  port: 8443
-  server: 196.198.111.166
-  servername: usr-6b09ce88-api-v3.alcors.net
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '西班牙+V2CROSS.COM #2'
+  name: 俄罗斯+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: '42426c882c5fcd41'
-  server: 196.196.149.81
-  servername: 7aa271t.es1.h1clayd.click
+    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+    short-id: 'd05a120d3506d2cc'
+  server: 178.248.236.229
+  servername: 144.hexdey.com
   tls: false
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  ws-opts:
-    headers:
-      Host: 7aa271t.es1.h1clayd.click
-- name: 美国+CloudFlare节点
-  network: ws
+  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+- name: '英国+伦敦南岸大学 #2'
+  network: tcp
   port: 443
-  server: 14f7f5f0.mrbl69black.pages.dev
-  servername: 14f7f5f0.mrbl69black.pages.dev
+  server: 136.148.83.70
+  servername: aszbk-ru-78dc.my-fade.cloud
   tls: true
   type: vless
-  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
+  uuid: 00000000-0000-0001-0000-000000000000
   ws-opts:
-    headers:
-      Host: 14f7f5f0.mrbl69black.pages.dev
     path: '%2F'
-- name: '美国+V2CROSS.COM #1'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '美国+V2CROSS.COM #2'
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.107
-  skip-cert-verify: true
-  sni: de2-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-- flow: xtls-rprx-vision
-  name: 台湾省台北市+中华电信
+- client-fingerprint: firefox
+  name: 爱沙尼亚+V2CROSS.COM
   network: tcp
-  port: 54075
+  port: 443
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: 'fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: '361d0dd59c70516f'
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
   tls: false
   type: vless
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 英国+V2CROSS.COM
+  network: tcp
+  port: 443
+  server: 2.29.221.253
+  tls: false
+  type: vless
+  uuid: 51b1595c-a1d1-4b11-b2de-535a72e04b12
+  ws-opts:
+    headers:
+      Host: play.google.com
+    path: '%2F'
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
