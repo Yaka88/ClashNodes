@@ -1,4 +1,28 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 美国 CloudFlare节点
+  network: ws
+  port: '443'
+  server: tobago-companion-toolbox-hansen.trycloudflare.com
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: tobago-companion-toolbox-hansen.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公...
+  network: tcp
+  port: '52080'
+  server: 172.245.106.236
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -50,3 +74,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: '!!str 757dc37bbfc27a79'
+  server: 137.175.6.15
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75

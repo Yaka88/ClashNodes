@@ -1,34 +1,12 @@
 proxies:
-- client-fingerprint: qq
-  name: 英国+伦敦南岸大学
-  network: tcp
-  port: 443
-  server: 136.148.83.71
-  servername: wccfu-ru-79dc.my-fade.cloud
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    path: '%2F'
-- client-fingerprint: chrome
-  name: '英国+伦敦南岸大学 #2'
-  network: tcp
-  port: 443
-  server: 136.148.83.70
-  servername: aszbk-ru-78dc.my-fade.cloud
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    path: '%2F'
 - name: 英国+V2CROSS.COM
   network: tcp
   port: 443
-  server: 2.29.221.253
+  server: 167.172.35.223
   tls: false
   type: vless
-  uuid: 51b1595c-a1d1-4b11-b2de-535a72e04b12
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
   ws-opts:
     headers:
-      Host: play.google.com
+      Host: store.steampowered.com
     path: '%2F'
