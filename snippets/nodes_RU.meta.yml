@@ -1,14 +1,14 @@
 proxies:
-- client-fingerprint: edge
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '俄罗斯+V2CROSS.COM #1'
+  name: 俄罗斯+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: '!!str d05a120d3506d2cc'
-  server: 178.248.236.229
-  servername: 144.hexdey.com
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: '!!str db04ce8bdb8900f1'
+  server: 185.134.203.106
+  servername: 1.3.3.7
   tls: false
   type: vless
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a

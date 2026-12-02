@@ -1,12 +1,1 @@
-proxies:
-- name: 英国+V2CROSS.COM
-  network: tcp
-  port: 443
-  server: 167.172.35.223
-  tls: false
-  type: vless
-  uuid: 40992c2a-513e-4837-9594-23411fd42afd
-  ws-opts:
-    headers:
-      Host: store.steampowered.com
-    path: '%2F'
+proxies: []
