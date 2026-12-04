@@ -1,48 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: '165001f96060b6bd'
-  server: 168.113.143.80
-  servername: charts.larchstatic.com
-  tls: false
-  type: vless
-  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: '伊朗+V2CROSS.COM #3'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: 'c41e35299956dfb4'
-  server: 217.60.57.76
-  servername: glyphs.larchstatic.com
-  tls: false
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  ws-opts:
-    headers:
-      Host: glyphs.larchstatic.com
-- alterId: 0
-  cipher: auto
-  name: 美国 CloudFlare节点
-  network: ws
-  port: '443'
-  server: continent-urw-caribbean-respective.trycloudflare.com
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: continent-urw-caribbean-respective.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- name: 塞舌尔+V2CROSS.COM
+  name: 塞舌尔+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
@@ -53,10 +11,6 @@ proxies:
   tls: false
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  ws-opts:
-    headers:
-      Host: c12d96t.es7.h1clayd.click
-    path: '%2F'
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
