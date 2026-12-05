@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  name: 爱沙尼亚+V2CROSS.COM
+  name: '爱沙尼亚+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:

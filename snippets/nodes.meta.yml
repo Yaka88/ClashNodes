@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  name: 爱沙尼亚+V2CROSS.COM
+  name: '爱沙尼亚+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:
@@ -14,32 +14,6 @@ proxies:
   ws-opts:
     headers:
       Host: 5d0319t.nl7.h1clayd.click
-    path: '%2F'
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 塞舌尔+V2CROSS.COM
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v1-6b10251e.vmagnum.win
-  tls: true
-  type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- name: '塞舌尔+V2CROSS.COM #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: '81aa48dc17a132ee'
-  server: 196.242.3.9
-  servername: c12d96t.es7.h1clayd.click
-  tls: false
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  ws-opts:
-    headers:
-      Host: c12d96t.es7.h1clayd.click
     path: '%2F'
 - flow: ''
   name: 日本3|@ripaojiedian
