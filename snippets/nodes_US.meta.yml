@@ -1,24 +1,4 @@
 proxies:
-- name: 北美地区+V2CROSS.COM
-  password: ePPsH1bMFD
-  port: 50541
-  server: 23.141.172.229
-  skip-cert-verify: true
-  sni: is1-ssl.mzstatic.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  name: 美国+Xerox
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '!!str 0b7a02ad3ef5b4e3'
-  server: 13.141.36.121
-  servername: bdc5a0t.lt1.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

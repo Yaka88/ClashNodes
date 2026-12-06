@@ -1,9 +1,18 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '塞舌尔+V2CROSS.COM #1'
+- flow: xtls-rprx-vision
+  name: 瑞典+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: '1c3e8241a8743df9'
+  server: 94.185.83.38
+  servername: key-master-saver.com
+  tls: false
+  type: vless
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+- flow: xtls-rprx-vision
+  name: 塞舌尔+V2CROSS.COM
   network: tcp
   port: 8443
   server: nl.alpheratzz.org
@@ -11,30 +20,42 @@ proxies:
   tls: true
   type: vless
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  ws-opts:
-    headers:
-      Host: nl.alpheratzz.org
-    path: '%2F'
-- name: 北美地区+V2CROSS.COM
-  password: ePPsH1bMFD
-  port: 50541
-  server: 23.141.172.229
-  skip-cert-verify: true
-  sni: is1-ssl.mzstatic.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  name: 美国+Xerox
+- flow: xtls-rprx-vision
+  name: 荷兰+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-  server: 13.141.36.121
-  servername: bdc5a0t.lt1.h1clayd.click
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: '1c3e8241a8743df9'
+  server: 94.228.222.89
+  servername: key-master-saver.com
   tls: false
   type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '塞舌尔+V2CROSS.COM #1'
+  port: 8443
+  server: nl.alpheratzz.org
+  servername: api-v1-6b10251e.vmagnum.win
+  tls: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+- name: '塞舌尔+V2CROSS.COM #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: '81aa48dc17a132ee'
+  server: 196.242.3.9
+  servername: c12d96t.es7.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    path: '%2F'
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
