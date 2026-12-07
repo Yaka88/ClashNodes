@@ -1,1 +1,10 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  name: 瑞典+V2CROSS.COM
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan

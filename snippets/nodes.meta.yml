@@ -1,49 +1,21 @@
 proxies:
-- flow: xtls-rprx-vision
-  name: 瑞典+V2CROSS.COM
+- client-fingerprint: ios
+  name: 美国+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: '1c3e8241a8743df9'
-  server: 94.185.83.38
-  servername: key-master-saver.com
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+    short-id: '39496c3904d5ab31'
+  server: a8083et.de21.nodegate.club
+  servername: a8083et.de21.nodegate.club
   tls: false
   type: vless
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-- flow: xtls-rprx-vision
-  name: 塞舌尔+V2CROSS.COM
-  network: tcp
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v1-6b10251e.vmagnum.win
-  tls: true
-  type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- flow: xtls-rprx-vision
-  name: 荷兰+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: '1c3e8241a8743df9'
-  server: 94.228.222.89
-  servername: key-master-saver.com
-  tls: false
-  type: vless
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '塞舌尔+V2CROSS.COM #1'
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v1-6b10251e.vmagnum.win
-  tls: true
-  type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- name: '塞舌尔+V2CROSS.COM #2'
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  ws-opts:
+    headers:
+      Host: a8083et.de21.nodegate.club
+    path: '%2F'
+- name: 塞舌尔+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
@@ -54,8 +26,127 @@ proxies:
   tls: false
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 日本+东京Amazon数据中心
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+- alpn:
+  - h2
+  name: 瑞典+V2CROSS.COM
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- flow: xtls-rprx-vision
+  name: '塞舌尔+V2CROSS.COM #2'
+  network: tcp
+  port: 8443
+  server: nl.alpheratzz.org
+  servername: api-v1-6b10251e.vmagnum.win
+  tls: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   ws-opts:
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: 英国+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 31.76.127.59
+  servername: v9-eim.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: '美国+CloudFlare节点 #1'
+  network: ws
+  port: 8443
+  server: 172.66.0.118
+  servername: senflarelink-node-m3bfbn.pages.dev
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+    path: '%2Fflow%3D'
+- client-fingerprint: firefox
+  name: 美国+Xerox
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+  server: 13.141.36.121
+  servername: bdc5a0t.lt1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: '美国+CloudFlare节点 #2'
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: wallweb-4r0.pages.dev
+  tls: true
+  type: vless
+  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
+  ws-opts:
+    headers:
+      Host: wallweb-4r0.pages.dev
     path: '%2F'
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '塞舌尔+V2CROSS.COM #3'
+  network: tcp
+  port: 8443
+  server: nl.alpheratzz.org
+  servername: api-v1-6b10251e.vmagnum.win
+  tls: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  ws-opts:
+    headers:
+      Host: nl.alpheratzz.org
+    path: '%2F'
+- flow: xtls-rprx-vision
+  name: '瑞典+V2CROSS.COM #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: '1c3e8241a8743df9'
+  server: 94.185.83.38
+  servername: key-master-saver.com
+  tls: false
+  type: vless
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+- name: '美国+CloudFlare节点 #3'
+  network: ws
+  port: 2083
+  server: 172.67.67.89
+  servername: wk1.f1w.de5.net
+  tls: true
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+    path: '%2F%252F'
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -136,132 +227,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: 'f31ed813a822380e'
-  server: 103.103.245.195
-  servername: www.vollcloud.com
-  tls: false
-  type: vless
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
-- flow: xtls-rprx-vision
-  name: 台湾1|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
-    short-id: 'dd15c2dcc096ae67'
-  server: sky2.tw.fastline0927.com
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
-- flow: xtls-rprx-vision
-  name: 台湾5|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: 'dabd7ab0701e8e66'
-  server: xw1.tw.fastline0927.com
-  servername: www.hdtou.com
-  tls: false
-  type: vless
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-- name: 台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
-  port: 443
-  server: sky2.tw.fastline0927.com
-  sni: sky2.tw.fastline0927.com
-  tls: false
-  type: hysteria2
-- flow: xtls-rprx-vision
-  name: 台湾6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
-    short-id: '6421c05faa2eddd7'
-  server: se1.tw.fastline0927.com
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 9a5548a6-411f-40b0-884f-546e30771741
-- name: 台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
-  port: 443
-  server: se1.tw.fastline0927.com
-  sni: se1.tw.fastline0927.com
-  tls: false
-  type: hysteria2
-- flow: xtls-rprx-vision
-  name: 台湾8|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: '7dfc093ffd580612'
-  server: xw600.tw.fastinterbf.com
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
-- name: 台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  port: 443
-  server: xw600.tw.fastinterbf.com
-  sni: xw600.tw.fastinterbf.com
-  tls: false
-  type: hysteria2
-- name: 美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  port: 443
-  server: ra1.us.fastinterbf.com
-  sni: ra1.us.fastinterbf.com
-  tls: false
-  type: hysteria2
-- flow: xtls-rprx-vision
-  name: 马来西亚|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI
-    short-id: '7a42cb565ee4630a'
-  server: 156.59.62.115
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
-- name: 马来西亚2|@ripaojiedian
-  password: N1_cT1DWTo8QV5q0GckpOynd
-  port: 443
-  server: 156.59.62.115
-  sni: my.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-- flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: 'eae565feb749662c'
-  server: se1.kr.fastline0927.com
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- name: 韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
 - alpn:
   - ''
   flow: xtls-rprx-vision
