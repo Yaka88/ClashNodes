@@ -1,33 +1,16 @@
 proxies:
-- client-fingerprint: ios
-  name: 爱沙尼亚+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
-    short-id: '!!str 39496c3904d5ab31'
-  server: a8083et.de21.nodegate.club
-  servername: a8083et.de21.nodegate.club
-  tls: false
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  ws-opts:
-    headers:
-      Host: a8083et.de21.nodegate.club
-    path: '%2F'
 - client-fingerprint: firefox
   name: '爱沙尼亚+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: '!!str 361d0dd59c70516f'
-  server: 196.196.148.85
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '!!str 5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
   tls: false
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   ws-opts:
     headers:
-      Host: 5d0319t.nl7.h1clayd.click
-    path: '%2F'
+      Host: 6d0d3ct.se5.h1clayd.shop

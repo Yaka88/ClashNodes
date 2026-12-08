@@ -1,4 +1,12 @@
 proxies:
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: v1n4.11676767.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

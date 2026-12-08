@@ -1,1 +1,14 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 新加坡|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.123
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
