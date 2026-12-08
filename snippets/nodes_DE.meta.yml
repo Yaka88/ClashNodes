@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+- name: 德国+V2CROSS.COM
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  skip-cert-verify: true
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
