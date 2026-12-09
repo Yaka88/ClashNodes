@@ -1,25 +1,16 @@
 proxies:
-- name: 美国+CloudFlare节点
-  network: ws
+- client-fingerprint: firefox
+  name: 美国+Xerox
+  network: tcp
   port: 443
-  server: vless3.gem-audio2.us.ci
-  servername: vless3.gem-audio2.us.ci
-  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: '!!str e1fe01eaac657173'
+  server: 13.141.51.162
+  servername: 55661dt.nl9.hopnode.icu
+  tls: false
   type: vless
-  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
-- client-fingerprint: chrome
-  name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 2096
-  server: saas.sin.fan
-  servername: vp9.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp9.1145678.xyz
-    path: '%2Fthread%2Flist'
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

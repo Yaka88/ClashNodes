@@ -1,54 +1,40 @@
 proxies:
-- name: 美国+CloudFlare节点
-  network: ws
-  port: 443
-  server: vless3.gem-audio2.us.ci
-  servername: vless3.gem-audio2.us.ci
-  tls: true
-  type: vless
-  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
-- name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 2096
-  server: saas.sin.fan
-  servername: vp9.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp9.1145678.xyz
-    path: '%2Fthread%2Flist'
-- name: 罗马尼亚+V2CROSS.COM
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  port: 443
-  server: 89.40.70.197
-  sni: big2.cf-data-sync.ru
-  tls: false
-  type: hysteria2
-- name: '罗马尼亚+V2CROSS.COM #1'
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  port: 443
-  server: big2.cf-data-sync.ru
-  sni: big2.cf-data-sync.ru
-  tls: false
-  type: hysteria2
 - client-fingerprint: firefox
-  name: 爱沙尼亚+V2CROSS.COM
+  name: 芬兰+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: 'e1fe01eaac657173'
+  server: 164.5.225.125
+  servername: 55661dt.nl9.hopnode.icu
   tls: false
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  ws-opts:
-    headers:
-      Host: 6d0d3ct.se5.h1clayd.shop
-    path: '%2F'
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- client-fingerprint: firefox
+  name: 欧盟+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- client-fingerprint: firefox
+  name: 美国+Xerox
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: 'e1fe01eaac657173'
+  server: 13.141.51.162
+  servername: 55661dt.nl9.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
