@@ -3,12 +3,12 @@ proxies:
   flow: xtls-rprx-vision
   name: 新加坡|@ripaojiedian
   network: tcp
-  port: 443
+  port: 46977
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.123
-  servername: www.17173.com
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: '!!str '
+  server: 156.245.144.61
+  servername: www.amazon.com
   tls: false
   type: vless
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
