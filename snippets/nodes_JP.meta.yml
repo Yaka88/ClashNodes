@@ -1,8 +1,9 @@
 proxies:
-- name: 日本+东京Amazon数据中心
+- name: '日本+东京Amazon数据中心 #1'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
 - client-fingerprint: chrome
@@ -56,3 +57,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 日本2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '!!str 8cba9f8699227340'
+  server: 107.148.2.129
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
