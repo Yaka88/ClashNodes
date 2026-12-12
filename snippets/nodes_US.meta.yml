@@ -1,18 +1,4 @@
 proxies:
-- name: 美国+V2CROSS.COM
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '美国+Xerox #1'
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

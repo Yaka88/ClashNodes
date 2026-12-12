@@ -1,18 +1,15 @@
 proxies:
-- name: 美国+V2CROSS.COM
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '美国+Xerox #1'
+- name: 澳大利亚+V2CROSS.COM
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
+  port: 443
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: '3c32e1d148f1b29c'
+  server: 196.242.10.27
+  servername: 8d3887t.nl25.h1clayd.shop
+  tls: false
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
