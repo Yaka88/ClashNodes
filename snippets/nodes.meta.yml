@@ -1,15 +1,103 @@
 proxies:
-- name: 澳大利亚+V2CROSS.COM
+- client-fingerprint: firefox
+  name: '爱沙尼亚+V2CROSS.COM #2'
   network: tcp
   port: 443
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: '3c32e1d148f1b29c'
-  server: 196.242.10.27
-  servername: 8d3887t.nl25.h1clayd.shop
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
   tls: false
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  ws-opts:
+    headers:
+      Host: 6d0d3ct.se5.h1clayd.shop
+    path: '%2F'
+- client-fingerprint: firefox
+  name: '爱沙尼亚+V2CROSS.COM #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: '361d0dd59c70516f'
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
+  tls: false
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  ws-opts:
+    headers:
+      Host: 5d0319t.nl7.h1clayd.click
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 荷兰+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+    short-id: 'f7d0420b8ab26060'
+  server: 130.78.23.12
+  servername: de3.global-cdn.org
+  tls: false
+  type: vless
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+- name: 欧盟+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '1463e3da6fb051f8'
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 俄罗斯+V2CROSS.COM
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 塞舌尔+V2CROSS.COM
+  network: tcp
+  port: 8443
+  server: 165.231.104.218
+  servername: api-v2.adhara.gripe
+  tls: true
+  type: vless
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+- name: 伊朗+V2CROSS.COM
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.58.118.183
+  skip-cert-verify: true
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: 日本+东京Amazon数据中心
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
+- flow: xtls-rprx-vision
+  name: '塞舌尔+V2CROSS.COM #1'
+  network: tcp
+  port: 8443
+  server: 165.231.104.218
+  servername: api-v2.adhara.gripe
+  tls: true
+  type: vless
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws

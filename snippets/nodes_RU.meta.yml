@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+- name: 俄罗斯+V2CROSS.COM
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
