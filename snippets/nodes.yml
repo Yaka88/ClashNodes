@@ -1,11 +1,22 @@
 proxies:
-- name: 日本+东京Amazon数据中心
+- name: '日本+东京Amazon数据中心 #1'
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+- alterId: 0
+  cipher: auto
+  name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公...
+  network: tcp
+  port: 52080
+  server: 172.245.106.236
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0

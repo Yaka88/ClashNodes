@@ -1,17 +1,22 @@
 proxies:
-- client-fingerprint: chrome
-  name: 美国+CloudFlare节点
-  network: ws
-  port: 2083
-  server: 104.18.216.16
-  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-    path: '%2F'
+- name: 美国+惠普HP
+  password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
+  port: 30000
+  server: gcmmyo11e.hk-node.552213.xyz
+  skip-cert-verify: true
+  sni: hk-ssl.552213.xyz
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公...
+  network: tcp
+  port: 52080
+  server: 172.245.106.236
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

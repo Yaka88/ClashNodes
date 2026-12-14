@@ -1,1 +1,13 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: 俄罗斯+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: '!!str ec25ece1e3a2ca63'
+  server: 80.66.79.158
+  servername: 90ac46t.msk1.safetunn.shop
+  tls: false
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
