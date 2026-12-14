@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  name: '爱沙尼亚+V2CROSS.COM #2'
+  name: '爱沙尼亚+V2CROSS.COM #4'
   network: tcp
   port: 443
   reality-opts:
@@ -11,12 +11,21 @@ proxies:
   tls: false
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  ws-opts:
-    headers:
-      Host: 6d0d3ct.se5.h1clayd.shop
-    path: '%2F'
-- client-fingerprint: firefox
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: '爱沙尼亚+V2CROSS.COM #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: '!!str 217d9020b82aa769'
+  server: 196.196.148.187
+  servername: 33999at.de22.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- client-fingerprint: firefox
+  name: '爱沙尼亚+V2CROSS.COM #3'
   network: tcp
   port: 443
   reality-opts:
@@ -31,3 +40,16 @@ proxies:
     headers:
       Host: 5d0319t.nl7.h1clayd.click
     path: '%2F'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '爱沙尼亚+V2CROSS.COM #5'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: '!!str 0fce982486ad9e62'
+  server: 196.196.148.234
+  servername: 8cc3e3t.us12.safetunn.shop
+  tls: false
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989

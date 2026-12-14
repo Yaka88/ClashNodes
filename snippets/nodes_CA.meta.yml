@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  name: 加拿大+V2CROSS.COM
+  network: tcp
+  port: 49448
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: '!!str 896ca4'
+  server: foriran.captain-na.com
+  servername: www.cloudflare.com
+  tls: false
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  ws-opts:
+    headers:
+      Host: technolife.com
+    path: '%2F'

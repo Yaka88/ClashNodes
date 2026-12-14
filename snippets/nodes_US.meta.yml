@@ -1,5 +1,18 @@
 proxies:
 - client-fingerprint: chrome
+  name: 美国+CloudFlare节点
+  network: ws
+  port: 2083
+  server: 104.18.216.16
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
   network: ws

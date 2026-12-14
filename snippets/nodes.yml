@@ -1,5 +1,6 @@
 proxies:
 - name: 日本+东京Amazon数据中心
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -11,4 +12,20 @@ proxies:
   port: 443
   server: zhilegelian444.bpca2026.top
   sni: zhilegelian444.bpca2026.top
+  type: trojan
+- name: 新加坡|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 日本|@ripaojiedian
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
   type: trojan
