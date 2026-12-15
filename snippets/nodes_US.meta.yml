@@ -1,22 +1,4 @@
 proxies:
-- name: 美国+惠普HP
-  password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
-  port: 30000
-  server: gcmmyo11e.hk-node.552213.xyz
-  skip-cert-verify: true
-  sni: hk-ssl.552213.xyz
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公...
-  network: tcp
-  port: 52080
-  server: 172.245.106.236
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -85,3 +67,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 美国4|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: '!!str f79125b987dc2e81'
+  server: 5.161.29.23
+  servername: www.python.org
+  tls: false
+  type: vless
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135

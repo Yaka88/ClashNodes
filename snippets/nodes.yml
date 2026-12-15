@@ -1,22 +1,11 @@
 proxies:
 - name: '日本+东京Amazon数据中心 #1'
-  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: 美国 纽约州伊利县威廉斯维尔村ColoCrossing有限公...
-  network: tcp
-  port: 52080
-  server: 172.245.106.236
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -24,18 +13,58 @@ proxies:
   server: zhilegelian444.bpca2026.top
   sni: zhilegelian444.bpca2026.top
   type: trojan
-- name: 新加坡|@ripaojiedian
+- name: 香港2|@ripaojiedian
   network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27200
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27120
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 日本|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 新加坡|@ripaojiedian
   network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27160
+  port: '11371'
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 香港3|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 香港1|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 韩国2|@ripaojiedian
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
