@@ -1,31 +1,32 @@
 proxies:
 - client-fingerprint: firefox
-  name: 美国+Xerox
+  flow: xtls-rprx-vision
+  name: 爱沙尼亚+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: 'e1fe01eaac657173'
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: '0fce982486ad9e62'
+  server: 196.196.148.234
+  servername: 8cc3e3t.us12.safetunn.shop
   tls: false
   type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 伊朗+V2CROSS.COM
+  name: 以色列+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
-    short-id: 'a42edba9fd083572'
-  server: 176.12.79.55
-  servername: kz2.s812331.shop
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: '0fce982486ad9e62'
+  server: 8cc3e3t.us12.safetunn.shop
+  servername: 8cc3e3t.us12.safetunn.shop
   tls: false
   type: vless
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-- client-fingerprint: safari
-  name: 以色列+V2CROSS.COM
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: random
+  name: '以色列+V2CROSS.COM #2'
   network: tcp
   port: 443
   reality-opts:
@@ -36,22 +37,7 @@ proxies:
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- alterId: 0
-  cipher: auto
-  name: 美国 Akamai科技公司CDN网络节点
-  network: ws
-  port: 443
-  server: uk01a.anyco.vip
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
-- client-fingerprint: firefox
-  name: 欧盟+V2CROSS.COM
+- name: 欧盟+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
