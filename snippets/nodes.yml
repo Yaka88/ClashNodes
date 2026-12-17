@@ -1,4 +1,11 @@
 proxies:
+- name: 日本+东京都亚马逊(Amazon)公司数据中心
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -10,8 +17,28 @@ proxies:
   cipher: auto
   name: 台湾4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 136.176.200.6
+  port: '1270'
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 日本6|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 香港3|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 87.83.171.8
   servername: xmfhlpy.com
   tls: true
   type: vmess

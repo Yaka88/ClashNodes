@@ -1,4 +1,50 @@
 proxies:
+- name: 美国+麻省理工学院
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: d18hybc8il36ui.cloudfront.net
+  tls: false
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: '%2Fzaya'
+- name: 美国+Xerox
+  network: ws
+  port: 80
+  server: 13.227.65.33
+  servername: d18hybc8il36ui.cloudfront.net
+  tls: false
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: '%2Fzaya'
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  tls: false
+  type: vless
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
+  ws-opts:
+    headers:
+      Host: worker3.xoxid22463.workers.dev
+    path: '%2FPRqCczzbfWhvkKK6'
+- name: '美国+麻省理工学院 #1'
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  ws-opts:
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+    path: '%2Fyay'
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

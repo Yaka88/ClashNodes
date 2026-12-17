@@ -1,1 +1,22 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  name: 俄罗斯+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 91.201.115.156
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: '%2Finfo%2Fdocument%2Fproxyip%3DProxyIP.US.CMLiussss.net%3Fed%3D2560'
+- name: '俄罗斯+V2CROSS.COM #1'
+  network: ws
+  port: 443
+  server: 91.201.115.156
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
