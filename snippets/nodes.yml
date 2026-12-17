@@ -1,11 +1,74 @@
 proxies:
-- name: 日本+东京都亚马逊(Amazon)公司数据中心
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 乌克兰 V2CROSS.COM
+  network: tcp
+  port: '11371'
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #1'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #2'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #3'
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #4'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #5'
+  network: tcp
+  port: '11371'
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #6'
+  network: tcp
+  port: '11371'
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
