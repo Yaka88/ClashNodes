@@ -1,10 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 美国 V2CROSS.COM
+  name: 美国 加州
   network: tcp
   port: 11371
-  server: 173.232.182.33
+  server: 64.204.147.96
   servername: xmfhlpy.com
   tls: true
   type: vmess
