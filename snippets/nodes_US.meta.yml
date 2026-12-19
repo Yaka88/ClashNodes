@@ -1,23 +1,46 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
+  name: 美国+
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.169
+  server: 40.27.216.70
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
+  name: '美国 '
+  network: tcp
+  port: '11371'
+  server: 40.27.216.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.104
+  servername: anytype.io
+  tls: false
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- alterId: 0
+  cipher: auto
   name: 美国 加州
   network: tcp
-  port: 11371
-  server: 64.204.147.96
+  port: '1270'
+  server: 64.204.147.125
   servername: xmfhlpy.com
   tls: true
   type: vmess
