@@ -1,10 +1,1 @@
-proxies:
-- name: 法国+V2CROSS.COM
-  network: ws
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 8443
-  server: 194.9.62.42
-  sni: likejennie.pages.dev
-  type: trojan
-  ws-opts:
-    path: '%2F'
+proxies: []
