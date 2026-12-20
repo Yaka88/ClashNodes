@@ -1,20 +1,70 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 美国 V2CROSS.COM
+  name: 英国 V2CROSS.COM
   network: tcp
-  port: '11371'
-  server: 173.232.182.168
+  port: 11371
+  server: 82.153.62.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '美国 V2CROSS.COM #1'
+  name: 西班牙 V2CROSS.COM
   network: tcp
   port: 11371
-  server: 173.232.182.6
+  server: 93.177.115.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 乌克兰 V2CROSS.COM
+  network: tcp
+  port: '11371'
+  server: 178.93.212.231
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 V2CROSS.COM
+  network: tcp
+  port: 1270
+  server: 173.232.182.116
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #1'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 罗马尼亚 V2CROSS.COM
+  network: tcp
+  port: '1270'
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '罗马尼亚 V2CROSS.COM #1'
+  network: tcp
+  port: 1270
+  server: 176.126.194.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -24,37 +74,7 @@ proxies:
   name: 美国 联合航空通信网络(北部通用)
   network: tcp
   port: '11371'
-  server: 76.9.109.78
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 乌克兰 V2CROSS.COM
-  network: raw
-  port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #1'
-  network: raw
-  port: 11371
-  server: 178.93.212.231
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '美国 V2CROSS.COM #2'
-  network: raw
-  port: 11371
-  server: 173.232.182.168
+  server: 76.9.109.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -63,38 +83,8 @@ proxies:
   cipher: auto
   name: '乌克兰 V2CROSS.COM #2'
   network: tcp
-  port: 11371
-  server: 178.93.212.177
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '美国 V2CROSS.COM #3'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国 加州
-  network: tcp
-  port: 11371
-  server: 64.204.147.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '美国 联合航空通信网络(北部通用) #1'
-  network: tcp
-  port: '11371'
-  server: 76.9.109.60
+  port: 1270
+  server: 178.93.212.107
   servername: xmfhlpy.com
   tls: true
   type: vmess

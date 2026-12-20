@@ -1,13 +1,54 @@
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国+加州
+- alterId: 0
+  cipher: auto
+  name: 英国 V2CROSS.COM
+  network: tcp
+  port: 11371
+  server: 82.153.62.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 西班牙 V2CROSS.COM
+  network: tcp
+  port: 11371
+  server: 93.177.115.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 64.204.147.151
+  server: 173.232.182.151
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 乌克兰 V2CROSS.COM
+  network: tcp
+  port: '11371'
+  server: 178.93.212.231
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- flow: xtls-rprx-vision
+  name: 伊朗+V2CROSS.COM
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 151.247.88.43
   servername: cloudflare.com
   tls: false
   type: vless
@@ -16,28 +57,8 @@ proxies:
   cipher: auto
   name: 美国 V2CROSS.COM
   network: tcp
-  port: '11371'
-  server: 173.232.182.168
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '美国 V2CROSS.COM #1'
-  network: tcp
-  port: 11371
-  server: 173.232.182.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国 联合航空通信网络(北部通用)
-  network: tcp
-  port: '11371'
-  server: 76.9.109.78
+  port: 1270
+  server: 173.232.182.116
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -49,118 +70,82 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 176.126.194.43
+  server: 176.126.194.25
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 173.232.182.61
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  ws-opts:
-    headers:
-      Host: cloudflare.com
-- alterId: 0
-  cipher: auto
-  name: 乌克兰 V2CROSS.COM
-  network: raw
-  port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #1'
-  network: raw
-  port: 11371
-  server: 178.93.212.231
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
+- flow: xtls-rprx-vision
   name: '罗马尼亚+V2CROSS.COM #1'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 176.126.194.16
+  server: 176.126.194.34
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '美国 V2CROSS.COM #2'
-  network: raw
-  port: 11371
-  server: 173.232.182.168
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #2'
+  name: '乌克兰 V2CROSS.COM #1'
   network: tcp
-  port: 11371
-  server: 178.93.212.177
+  port: '1270'
+  server: 178.93.212.125
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '美国 V2CROSS.COM #3'
+  name: 罗马尼亚 V2CROSS.COM
+  network: tcp
+  port: '1270'
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '罗马尼亚 V2CROSS.COM #1'
+  network: tcp
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 联合航空通信网络(北部通用)
   network: tcp
   port: '11371'
-  server: 173.232.182.33
+  server: 76.9.109.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: '英国+V2CROSS.COM #1'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 美国+加州
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.153.233.25
+  server: 64.204.147.241
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 美国 加州
+  name: '乌克兰 V2CROSS.COM #2'
   network: tcp
-  port: 11371
-  server: 64.204.147.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '美国 联合航空通信网络(北部通用) #1'
-  network: tcp
-  port: '11371'
-  server: 76.9.109.60
+  port: 1270
+  server: 178.93.212.107
   servername: xmfhlpy.com
   tls: true
   type: vmess
