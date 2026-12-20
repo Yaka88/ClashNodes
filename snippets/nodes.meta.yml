@@ -1,17 +1,20 @@
 proxies:
-- name: 日本+东京Amazon数据中心
+- alterId: 0
+  cipher: auto
+  name: 罗马尼亚 V2CROSS.COM
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
+  port: '1270'
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 乌克兰 V2CROSS.COM
-  network: tcp
-  port: '11371'
-  server: 178.93.212.78
+  network: raw
+  port: 1270
+  server: 178.93.212.107
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -19,43 +22,118 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '乌克兰 V2CROSS.COM #1'
-  network: raw
-  port: 1270
-  server: 178.93.212.233
+  network: tcp
+  port: '11371'
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: '%2Fxiron'
+- name: 欧盟+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- alterId: 0
+  cipher: auto
+  name: '乌克兰 V2CROSS.COM #2'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.107
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 美国 联合航空通信网络(北部通用)
+  name: '乌克兰 V2CROSS.COM #3'
+  network: tcp
+  port: '1270'
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 英国+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 31.76.127.59
+  servername: v9-eim.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    path: '%2F'
+- alpn:
+  - http/1.1
+  name: 巴西圣保罗+CloudFlare节点
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 188.114.96.3
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  type: trojan
+  ws-opts:
+    path: '%2Ftr%2FZFttmjSqvda5ohOQ%3Fed%3D2560'
+- alterId: 0
+  cipher: auto
+  name: 美国 加州
   network: tcp
   port: 1270
-  server: 76.9.109.17
+  server: 64.204.147.188
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '美国 '
+  name: '乌克兰 V2CROSS.COM #4'
   network: tcp
-  port: 1270
-  server: 40.27.216.17
+  port: '11371'
+  server: 178.93.212.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 罗马尼亚 V2CROSS.COM
+- name: 法国+V2CROSS.COM
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 8443
+  server: 194.9.62.42
+  sni: likejennie.pages.dev
+  type: trojan
+  ws-opts:
+    path: '%2F'
+- client-fingerprint: firefox
+  name: 芬兰+V2CROSS.COM
   network: tcp
-  port: 1270
-  server: 176.126.194.26
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: 'e1fe01eaac657173'
+  server: 164.5.225.125
+  servername: 55661dt.nl9.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 美国+V2CROSS.COM
@@ -69,84 +147,6 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #2'
-  network: tcp
-  port: '11371'
-  server: 178.93.212.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: '乌克兰+V2CROSS.COM #2'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 178.93.212.187
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- flow: xtls-rprx-vision
-  name: 德国+V2CROSS.COM
-  network: tcp
-  port: 2376
-  reality-opts:
-    public-key: ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs
-    short-id: '8d71dabb94f88b30'
-  server: 33446.cdn.digitaldashcloud.com
-  servername: a0.awsstatic.com
-  tls: false
-  type: vless
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-- client-fingerprint: firefox
-  name: 欧盟+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #3'
-  network: tcp
-  port: '11371'
-  server: 178.93.212.195
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
-  name: '乌克兰+V2CROSS.COM #3'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 178.93.212.142
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: '乌克兰 V2CROSS.COM #4'
-  network: raw
-  port: 11371
-  server: 178.93.212.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
