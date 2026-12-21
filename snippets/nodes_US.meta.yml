@@ -1,4 +1,19 @@
 proxies:
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 美国+CloudFlare节点
+  network: xhttp
+  port: 443
+  server: u9.0k0.ccwu.cc
+  servername: u9.0k0.ccwu.cc
+  tls: true
+  type: vless
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  ws-opts:
+    headers:
+      Host: u9.0k0.ccwu.cc
+    path: '%2FkF81GTyEIKl5kCFh9lbczbn'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 美国+V2CROSS.COM
@@ -12,19 +27,14 @@ proxies:
   tls: false
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- client-fingerprint: chrome
-  name: 美国+CloudFlare节点
-  network: ws
+- name: '美国+V2CROSS.COM #1'
+  password: a1af96a453698e684a4837a5112cb1b2
   port: 443
-  server: 172.67.67.89
-  servername: v1n4.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n4.11676767.xyz
-    path: '%2Fpdf%2Fout.html'
+  server: 129.153.220.80
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

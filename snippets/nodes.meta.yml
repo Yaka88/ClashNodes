@@ -1,14 +1,18 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 新西兰 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 202.50.253.141
-  servername: xmfhlpy.com
+- alpn:
+  - h3
+  name: 美国+CloudFlare节点
+  network: xhttp
+  port: 443
+  server: u9.0k0.ccwu.cc
+  servername: u9.0k0.ccwu.cc
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  ws-opts:
+    headers:
+      Host: u9.0k0.ccwu.cc
+    path: '%2FkF81GTyEIKl5kCFh9lbczbn'
 - flow: xtls-rprx-vision
   name: 美国+V2CROSS.COM
   network: tcp
@@ -21,18 +25,20 @@ proxies:
   tls: false
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- name: 美国+CloudFlare节点
-  network: ws
+- name: 日本+V2CROSS.COM
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
+- name: '美国+V2CROSS.COM #1'
+  password: a1af96a453698e684a4837a5112cb1b2
   port: 443
-  server: 172.67.67.89
-  servername: v1n4.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n4.11676767.xyz
-    path: '%2Fpdf%2Fout.html'
+  server: 129.153.220.80
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
