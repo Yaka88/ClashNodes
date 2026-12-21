@@ -3,48 +3,28 @@ proxies:
   flow: xtls-rprx-vision
   name: 美国+V2CROSS.COM
   network: tcp
-  port: 52014
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.151
-  servername: cloudflare.com
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.101
+  servername: anytype.io
   tls: false
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 美国 V2CROSS.COM
-  network: tcp
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  name: 美国+CloudFlare节点
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: v1n4.11676767.xyz
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 美国 联合航空通信网络(北部通用)
-  network: tcp
-  port: '11371'
-  server: 76.9.109.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 美国+加州
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 64.204.147.241
-  servername: cloudflare.com
-  tls: false
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+    path: '%2Fpdf%2Fout.html'
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -113,3 +93,13 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- alterId: 0
+  cipher: auto
+  name: 美国4|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 82.110.49.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
