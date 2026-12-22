@@ -1,105 +1,29 @@
 proxies:
-- alpn:
-  - h3
-  name: 美国+CloudFlare节点
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.5.57
-  sni: kargar001.pages.dev
-  type: trojan
-  ws-opts:
-    path: '%2Ftr%3Fed%3D2560'
-- alterId: 0
-  cipher: auto
-  name: 丹麦 V2CROSS.COM
-  network: tcp
-  port: 1270
-  server: 158.173.6.208
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 美国+科罗拉多州NTT(美国)通信公司
+- flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
   network: tcp
   port: 443
-  server: 216.167.115.108
-  servername: tt.hysenvedio.top
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: 'eb3f70d5c2adb308'
+  server: 170.62.194.102
+  servername: anytype.io
+  skip-cert-verify: true
+  tls: false
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- name: 英国+桑德兰大学
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
   tls: true
   type: vless
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- alterId: 0
-  cipher: auto
-  name: 伊朗 V2CROSS.COM
-  network: tcp
-  port: 1270
-  server: 151.242.31.188
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 英国 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 185.122.130.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 443
-  server: saas.sin.fan
-  servername: v1n6.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   ws-opts:
     headers:
-      Host: v1n6.11676767.xyz
-    path: '%2Fdocuments%2Fdocument%2Fad'
-- alterId: 0
-  cipher: auto
-  name: 美国 加州
-  network: tcp
-  port: 1270
-  server: 64.204.147.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '伊朗 V2CROSS.COM #1'
-  network: tcp
-  port: 1270
-  server: 151.242.31.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '伊朗 V2CROSS.COM #2'
-  network: tcp
-  port: 1270
-  server: 151.247.88.89
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '英国 V2CROSS.COM #1'
-  network: tcp
-  port: 11371
-  server: 185.122.130.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      Host: es1.efv.me
+    path: '%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3'
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws

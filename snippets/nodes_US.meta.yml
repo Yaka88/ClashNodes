@@ -1,46 +1,18 @@
 proxies:
-- alpn:
-  - h3
-  name: 美国+CloudFlare节点
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.5.57
-  sni: kargar001.pages.dev
-  type: trojan
-  ws-opts:
-    path: '%2Ftr%3Fed%3D2560'
-- name: 美国+科罗拉多州NTT(美国)通信公司
-  network: tcp
-  port: 443
-  server: 216.167.115.108
-  servername: tt.hysenvedio.top
-  tls: true
-  type: vless
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - client-fingerprint: chrome
-  name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 443
-  server: saas.sin.fan
-  servername: v1n6.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n6.11676767.xyz
-    path: '%2Fdocuments%2Fdocument%2Fad'
-- alterId: 0
-  cipher: auto
-  name: 美国 加州
+  flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
   network: tcp
-  port: 1270
-  server: 64.204.147.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.102
+  servername: anytype.io
+  skip-cert-verify: true
+  tls: false
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
