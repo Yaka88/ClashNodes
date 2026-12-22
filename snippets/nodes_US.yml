@@ -1,13 +1,25 @@
 proxies:
-- name: 美国+CloudFlare节点
+- alpn:
+  - h3
+  name: 美国+CloudFlare节点
   network: ws
-  password: e7TTceggMwUMg+aFN:F4
+  password: bpb-trojan
   port: 443
-  server: 172.66.47.18
-  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
+  server: 104.26.5.57
+  sni: kargar001.pages.dev
   type: trojan
   ws-opts:
-    path: '%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560'
+    path: '%2Ftr%3Fed%3D2560'
+- alterId: 0
+  cipher: auto
+  name: 美国 加州
+  network: tcp
+  port: 1270
+  server: 64.204.147.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 美国4|@ripaojiedian

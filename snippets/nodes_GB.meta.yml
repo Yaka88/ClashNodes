@@ -1,15 +1,21 @@
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  name: 英国+V2CROSS.COM
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: '!!str fc8e5fe34703dbb7'
-  server: a5f590g.nl15.hopnode.icu
-  servername: a5f590g.nl15.hopnode.icu
-  tls: false
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- alterId: 0
+  cipher: auto
+  name: 英国 V2CROSS.COM
+  network: tcp
+  port: 11371
+  server: 185.122.130.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '英国 V2CROSS.COM #1'
+  network: tcp
+  port: 11371
+  server: 185.122.130.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
