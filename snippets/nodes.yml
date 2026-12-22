@@ -1,10 +1,13 @@
 proxies:
-- name: 日本+V2CROSS.COM
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
+- name: 美国+CloudFlare节点
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 172.66.47.18
+  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
   type: trojan
+  ws-opts:
+    path: '%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560'
 - name: 台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0

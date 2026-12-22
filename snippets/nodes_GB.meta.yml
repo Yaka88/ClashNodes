@@ -1,1 +1,15 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
+  name: 英国+V2CROSS.COM
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: '!!str fc8e5fe34703dbb7'
+  server: a5f590g.nl15.hopnode.icu
+  servername: a5f590g.nl15.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
