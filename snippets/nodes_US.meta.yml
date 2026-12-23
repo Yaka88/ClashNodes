@@ -7,24 +7,12 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: '!!str eb3f70d5c2adb308'
-  server: 170.62.194.103
+  server: 170.62.194.104
   servername: anytype.io
   tls: false
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - client-fingerprint: firefox
-  name: 美国+Xerox
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: '!!str e1fe01eaac657173'
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
-  tls: false
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '美国+V2CROSS.COM #1'
   network: tcp
@@ -32,7 +20,20 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: '!!str eb3f70d5c2adb308'
-  server: 170.62.194.104
+  server: 170.62.194.102
+  servername: anytype.io
+  tls: false
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '美国+V2CROSS.COM #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.103
   servername: anytype.io
   tls: false
   type: vless
