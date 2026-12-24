@@ -5,18 +5,15 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: '!!str 495b02e4ce9bacd3'
-  server: 199.19.77.70
-  servername: da1c91t.es2.hopnode.icu
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.102
+  servername: anytype.io
+  skip-cert-verify: true
   tls: false
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  ws-opts:
-    headers:
-      Host: da1c91t.es2.hopnode.icu
-    path: '%2F'
-- client-fingerprint: firefox
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '美国+V2CROSS.COM #1'
   network: tcp
@@ -24,14 +21,14 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: '!!str eb3f70d5c2adb308'
-  server: 170.62.194.102
+  server: 170.62.194.103
   servername: anytype.io
   tls: false
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '美国+V2CROSS.COM #4'
+  name: '美国+V2CROSS.COM #5'
   network: tcp
   port: 443
   reality-opts:

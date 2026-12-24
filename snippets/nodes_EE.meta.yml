@@ -1,14 +1,1 @@
-proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 爱沙尼亚+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: '!!str 217d9020b82aa769'
-  server: 196.196.148.187
-  servername: 33999at.de22.hopnode.icu
-  tls: false
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+proxies: []
