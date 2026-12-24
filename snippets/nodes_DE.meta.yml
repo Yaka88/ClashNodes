@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 德国+V2CROSS.COM
+  name: '德国+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:
@@ -11,3 +11,7 @@ proxies:
   tls: false
   type: vless
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  ws-opts:
+    headers:
+      Host: 8d3887t.nl25.h1clayd.shop
+    path: '%2F'

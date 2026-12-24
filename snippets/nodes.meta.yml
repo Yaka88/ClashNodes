@@ -1,31 +1,5 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '美国+V2CROSS.COM #3'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: 'eb3f70d5c2adb308'
-  server: 170.62.194.102
-  servername: anytype.io
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- flow: xtls-rprx-vision
-  name: '美国+V2CROSS.COM #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: 'eb3f70d5c2adb308'
-  server: 170.62.194.103
-  servername: anytype.io
-  tls: false
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- name: 德国+V2CROSS.COM
+- name: '德国+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:
@@ -36,29 +10,10 @@ proxies:
   tls: false
   type: vless
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-- alterId: 0
-  cipher: auto
-  name: 伊朗 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 151.242.31.105
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '美国+V2CROSS.COM #5'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: 'eb3f70d5c2adb308'
-  server: 170.62.194.101
-  servername: anytype.io
-  tls: false
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  ws-opts:
+    headers:
+      Host: 8d3887t.nl25.h1clayd.shop
+    path: '%2F'
 - name: 英国+桑德兰大学
   network: xhttp
   port: 443
@@ -71,29 +26,6 @@ proxies:
     headers:
       Host: es1.efv.me
     path: '%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3'
-- name: 欧盟+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- flow: xtls-rprx-vision
-  name: 芬兰+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: '35743ad235e9b7aa'
-  server: 6eceedt.tr2.safetunn.shop
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: false
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
