@@ -1,19 +1,71 @@
 proxies:
-- name: '德国+V2CROSS.COM #1'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 伊朗+V2CROSS.COM
   network: tcp
   port: 443
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: '3c32e1d148f1b29c'
-  server: 212.2.39.52
-  servername: 8d3887t.nl25.h1clayd.shop
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: 'a42edba9fd083572'
+  server: 176.12.79.55
+  servername: kz2.s812331.shop
   tls: false
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+- name: 爱沙尼亚+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: false
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- client-fingerprint: firefox
+  name: '芬兰+V2CROSS.COM #2'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+    short-id: '316b961d2852d759'
+  server: 164.5.225.144
+  servername: ba59b8x.nl9.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  ws-opts:
+    path: '%2F62dd00a41072'
+- client-fingerprint: firefox
+  name: 欧盟+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '0b7a02ad3ef5b4e3'
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   ws-opts:
     headers:
-      Host: 8d3887t.nl25.h1clayd.shop
+      Host: bdc5a0t.lt4.h1clayd.click
     path: '%2F'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 以色列+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: '217d9020b82aa769'
+  server: 109.66.98.63
+  servername: 33999at.de22.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
 - name: 英国+桑德兰大学
   network: xhttp
   port: 443
@@ -194,26 +246,6 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: xtls-rprx-vision
-  name: 香港2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: 'c6b71ca78e0b8edf'
-  server: 191.223.39.246
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
-- name: 香港|@ripaojiedian
-  network: tcp
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: trojan
-- flow: xtls-rprx-vision
   name: 新加坡|@ripaojiedian
   network: tcp
   port: 443
@@ -226,39 +258,82 @@ proxies:
   type: vless
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
+  name: 日本6|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: 'bd4d01addd9e9d51'
-  server: 107.149.126.16
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '6fe1b8edbe2e29e7'
+  server: 172.81.96.29
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
 - flow: xtls-rprx-vision
-  name: 马来西亚|@ripaojiedian
+  name: 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-    short-id: '8bf0455972fa9141'
-  server: 104.233.251.175
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: 'c6b71ca78e0b8edf'
+  server: 191.223.39.79
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: f5c27034-2bb1-4ed4-852f-807376286b78
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
 - alterId: 0
   cipher: auto
-  name: 美国4|@ripaojiedian
+  name: '新加坡|@ripaojiedian #1'
   network: tcp
-  port: '1270'
-  server: 176.116.35.17
+  port: '11371'
+  server: 91.124.168.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 新加坡3|@ripaojiedian
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 91.124.168.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 美国4|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 188.208.49.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 美国5|@ripaojiedian
+  network: tcp
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
+- flow: xtls-rprx-vision
+  name: 美国6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: '757dc37bbfc27a79'
+  server: 137.175.6.35
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
 - alpn:
   - ''
   flow: xtls-rprx-vision
