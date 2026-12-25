@@ -1,18 +1,5 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 伊朗+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
-    short-id: 'a42edba9fd083572'
-  server: 176.12.79.55
-  servername: kz2.s812331.shop
-  tls: false
-  type: vless
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-- name: 爱沙尼亚+V2CROSS.COM
+- name: '爱沙尼亚+V2CROSS.COM #1'
   network: tcp
   port: 443
   reality-opts:
@@ -23,8 +10,34 @@ proxies:
   tls: false
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  ws-opts:
+    headers:
+      Host: 6d0d3ct.se5.h1clayd.shop
+    path: '%2F'
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0295
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- flow: xtls-rprx-vision
+  name: 芬兰+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: '35743ad235e9b7aa'
+  server: 6eceedt.tr2.safetunn.shop
+  servername: 6eceedt.tr2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: firefox
-  name: '芬兰+V2CROSS.COM #2'
+  name: '芬兰+V2CROSS.COM #1'
   network: xhttp
   port: 443
   reality-opts:
@@ -37,47 +50,16 @@ proxies:
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   ws-opts:
     path: '%2F62dd00a41072'
-- client-fingerprint: firefox
-  name: 欧盟+V2CROSS.COM
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0292
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: '0b7a02ad3ef5b4e3'
-  server: 45.15.179.54
-  servername: bdc5a0t.lt4.h1clayd.click
-  tls: false
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  ws-opts:
-    headers:
-      Host: bdc5a0t.lt4.h1clayd.click
-    path: '%2F'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 以色列+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: '217d9020b82aa769'
-  server: 109.66.98.63
-  servername: 33999at.de22.hopnode.icu
-  tls: false
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- name: 英国+桑德兰大学
-  network: xhttp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
   tls: true
-  type: vless
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  ws-opts:
-    headers:
-      Host: es1.efv.me
-    path: '%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3'
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -283,9 +265,9 @@ proxies:
   uuid: a406f62a-d043-4660-8ea2-4501462e8032
 - alterId: 0
   cipher: auto
-  name: '新加坡|@ripaojiedian #1'
+  name: UA_speednode_0159
   network: tcp
-  port: '11371'
+  port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
   tls: true
@@ -306,9 +288,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 美国4|@ripaojiedian
+  name: US_speednode_0243
   network: tcp
-  port: '11371'
+  port: 11371
   server: 188.208.49.15
   servername: xmfhlpy.com
   tls: true
@@ -334,18 +316,478 @@ proxies:
   tls: false
   type: vless
   uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+- alterId: 0
+  cipher: auto
+  name: CH_speednode_0002
+  network: tcp
+  port: 1270
+  server: 84.75.165.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: ES_speednode_0015
+  network: tcp
+  port: 1270
+  server: 217.217.212.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0024
+  network: tcp
+  port: 1270
+  server: 82.152.192.52
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0025
+  network: tcp
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0026
+  network: tcp
+  port: 1270
+  server: 87.86.208.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0027
+  network: tcp
+  port: 1270
+  server: 82.110.60.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HU_speednode_0029
+  network: tcp
+  port: 11371
+  server: 87.229.48.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HU_speednode_0030
+  network: tcp
+  port: 1270
+  server: 87.229.48.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0033
+  network: tcp
+  port: 1270
+  server: 151.242.20.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0035
+  network: tcp
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0036
+  network: tcp
+  port: 1270
+  server: 151.244.213.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0037
+  network: tcp
+  port: 1270
+  server: 151.244.213.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0038
+  network: tcp
+  port: 11371
+  server: 151.244.213.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0039
+  network: tcp
+  port: 11371
+  server: 151.244.213.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0040
+  network: tcp
+  port: 1270
+  server: 151.244.213.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0041
+  network: tcp
+  port: 1270
+  server: 151.244.213.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0043
+  network: tcp
+  port: 11371
+  server: 151.244.213.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0044
+  network: tcp
+  port: 11371
+  server: 151.244.213.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IT_speednode_0045
+  network: tcp
+  port: 11371
+  server: 202.50.253.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - ''
-  flow: xtls-rprx-vision
-  name: TW_speednode_0026
+  name: JP_speednode_0047
   network: tcp
-  port: 47396
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: ''
+  type: trojan
+- alpn:
+  - ''
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: NL_speednode_0069
+  network: tcp
+  port: 52014
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: 'fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 217.119.143.9
+  servername: cloudflare.com
   skip-cert-verify: false
   tls: false
   type: vless
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: SE_speednode_0123
+  network: tcp
+  port: 1270
+  server: 45.159.13.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  flow: ''
+  name: TH_speednode_0150
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: 'a6d88500078b6e0e'
+  server: 119.59.98.52
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0151
+  network: tcp
+  port: 1270
+  server: 178.94.213.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0152
+  network: tcp
+  port: 11371
+  server: 178.93.231.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0153
+  network: tcp
+  port: 1270
+  server: 178.93.231.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0156
+  network: tcp
+  port: 1270
+  server: 91.124.168.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0157
+  network: tcp
+  port: 11371
+  server: 91.124.168.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: UA_speednode_0158
+  network: tcp
+  port: 1270
+  server: 91.124.168.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0282
+  network: tcp
+  port: 1270
+  server: 188.208.48.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0288
+  network: tcp
+  port: 1270
+  server: 68.67.199.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0296
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  flow: ''
+  name: US_speednode_0183
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
+    short-id: '203a26ad1f416a64'
+  server: 140.174.60.5
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+- alpn:
+  - ''
+  flow: ''
+  name: US_speednode_0187
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
+    short-id: 'f31e089fd01a4285'
+  server: 108.181.14.35
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0188
+  network: tcp
+  port: 1270
+  server: 178.208.186.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0227
+  network: tcp
+  port: 1270
+  server: 193.151.161.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0236
+  network: tcp
+  port: 1270
+  server: 188.208.49.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0255
+  network: tcp
+  port: 11371
+  server: 188.208.48.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0268
+  network: tcp
+  port: 1270
+  server: 188.208.49.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0270
+  network: tcp
+  port: 11371
+  server: 188.208.48.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0272
+  network: tcp
+  port: 1270
+  server: 193.151.161.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: US_speednode_0273
+  network: tcp
+  port: 443
+  server: prsv.space.done.s-keno.ru
+  servername: prsv.space.done.s-keno.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0280
+  network: tcp
+  port: 1270
+  server: 188.208.48.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0293
+  network: tcp
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US_speednode_0285
+  obfs: ''
+  obfs-password: ''
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 8443
+  server: 204.115.18.151
+  skip-cert-verify: true
+  sni: hk01.static-s3.org
+  tls: false
+  type: hysteria2

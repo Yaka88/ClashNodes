@@ -14,9 +14,9 @@ proxies:
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - alterId: 0
   cipher: auto
-  name: '新加坡|@ripaojiedian #1'
+  name: UA_speednode_0159
   network: tcp
-  port: '11371'
+  port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
   tls: true

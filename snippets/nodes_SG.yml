@@ -1,9 +1,9 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '新加坡|@ripaojiedian #1'
+  name: UA_speednode_0159
   network: tcp
-  port: '11371'
+  port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
   tls: true

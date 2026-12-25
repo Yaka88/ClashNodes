@@ -114,3 +114,13 @@ proxies:
   tls: false
   type: vless
   uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+- alpn:
+  - ''
+  name: JP_speednode_0047
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: ''
+  type: trojan
