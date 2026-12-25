@@ -1,30 +1,6 @@
 proxies:
-- name: '爱沙尼亚+V2CROSS.COM #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  ws-opts:
-    headers:
-      Host: 6d0d3ct.se5.h1clayd.shop
-    path: '%2F'
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0295
-  network: tcp
-  port: 11371
-  server: 64.204.147.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: 芬兰+V2CROSS.COM
   network: tcp
   port: 443
@@ -37,19 +13,55 @@ proxies:
   type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: firefox
-  name: '芬兰+V2CROSS.COM #1'
-  network: xhttp
+  flow: xtls-rprx-vision
+  name: 德国+V2CROSS.COM
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: '316b961d2852d759'
-  server: 164.5.225.144
-  servername: ba59b8x.nl9.hopnode.icu
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: '9efb5271d6c5a1c1'
+  server: 212.2.34.190
+  servername: 3f5607t.nl16.dunmore.icu
+  tls: false
+  type: vless
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0296
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '德国+V2CROSS.COM #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: '3c32e1d148f1b29c'
+  server: 212.2.39.52
+  servername: 8d3887t.nl25.h1clayd.shop
+  tls: false
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  ws-opts:
+    headers:
+      Host: 8d3887t.nl25.h1clayd.shop
+    path: '%2F'
+- client-fingerprint: firefox
+  name: 美国+Xerox
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: 'e1fe01eaac657173'
+  server: 13.141.51.162
+  servername: 55661dt.nl9.hopnode.icu
   tls: false
   type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  ws-opts:
-    path: '%2F62dd00a41072'
 - alterId: 0
   cipher: auto
   name: US_speednode_0292
@@ -60,6 +72,17 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- flow: xtls-rprx-vision
+  name: 美国+罗德岛州普罗维登斯市布朗大学
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
+  server: 138.16.160.132
+  servername: ya.ru
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -639,10 +662,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: US_speednode_0296
+  name: US_speednode_0295
   network: tcp
-  port: 1270
-  server: 64.204.147.161
+  port: 11371
+  server: 64.204.147.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
