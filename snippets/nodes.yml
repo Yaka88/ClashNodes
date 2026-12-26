@@ -1,20 +1,30 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: US_speednode_0296
+  name: US_speednode_0295
   network: tcp
-  port: 1270
-  server: 64.204.147.161
+  port: 11371
+  server: 64.204.147.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: US_speednode_0292
+  name: IT_speednode_0045
+  network: tcp
+  port: 11371
+  server: 202.50.253.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0296
   network: tcp
   port: 1270
-  server: 64.204.147.53
+  server: 64.204.147.161
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -234,16 +244,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: IT_speednode_0045
-  network: tcp
-  port: 11371
-  server: 202.50.253.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - ''
   name: JP_speednode_0047
@@ -346,10 +346,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: US_speednode_0295
+  name: US_speednode_0292
   network: tcp
-  port: 11371
-  server: 64.204.147.69
+  port: 1270
+  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess

@@ -12,19 +12,3 @@ proxies:
   tls: false
   type: vless
   uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-- client-fingerprint: chrome
-  name: '德国+V2CROSS.COM #2'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: '!!str 3c32e1d148f1b29c'
-  server: 212.2.39.52
-  servername: 8d3887t.nl25.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  ws-opts:
-    headers:
-      Host: 8d3887t.nl25.h1clayd.shop
-    path: '%2F'

@@ -1,6 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: US_speednode_0295
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: US_speednode_0296
   network: tcp
   port: 1270
@@ -9,40 +19,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  name: 美国+Xerox
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: '!!str e1fe01eaac657173'
-  server: 13.141.51.162
-  servername: 55661dt.nl9.hopnode.icu
-  tls: false
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0292
-  network: tcp
-  port: 1270
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国+罗德岛州普罗维登斯市布朗大学
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  server: 138.16.160.132
-  servername: ya.ru
-  tls: false
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian
@@ -164,10 +140,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: US_speednode_0295
+  name: US_speednode_0292
   network: tcp
-  port: 11371
-  server: 64.204.147.69
+  port: 1270
+  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
