@@ -1,20 +1,45 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: US_speednode_0295
+  name: US_speednode_0293
   network: tcp
-  port: 11371
-  server: 64.204.147.69
+  port: 1270
+  server: 64.204.147.89
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 美国+麻省理工学院
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 美国+加州
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 64.204.147.25
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: US_speednode_0296
+  name: '美国 加州 #1'
   network: tcp
   port: 1270
-  server: 64.204.147.161
+  server: 64.204.147.251
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -38,23 +63,6 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 美国3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: '!!str ac184496'
-  server: 172.235.32.253
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 美国|@ripaojiedian
   network: ws
   port: 443
@@ -70,33 +78,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: '!!str 51ecfe9e'
-  server: 172.236.241.130
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0243
-  network: tcp
-  port: 11371
-  server: 188.208.49.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 美国5|@ripaojiedian
   network: tcp
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
@@ -106,6 +87,33 @@ proxies:
   sni: qwec35.sadmartini.com
   type: trojan
 - client-fingerprint: chrome
+  flow: ''
+  name: 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: '!!str 0c2ca327'
+  server: 172.235.50.209
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- alterId: 0
+  cipher: auto
+  name: 美国4|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 188.208.49.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 美国6|@ripaojiedian
   network: tcp
@@ -113,11 +121,11 @@ proxies:
   reality-opts:
     public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
     short-id: '!!str 757dc37bbfc27a79'
-  server: 137.175.6.35
+  server: 137.175.6.36
   servername: www.apple.com
   tls: false
   type: vless
-  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
 - alterId: 0
   cipher: auto
   name: US_speednode_0282
@@ -140,10 +148,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: US_speednode_0295
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: US_speednode_0292
   network: tcp
   port: 1270
   server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0296
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -212,6 +240,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: US_speednode_0243
+  network: tcp
+  port: 11371
+  server: 188.208.49.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: US_speednode_0255
   network: tcp
   port: 11371
@@ -270,16 +308,6 @@ proxies:
   network: tcp
   port: 1270
   server: 188.208.48.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0293
-  network: tcp
-  port: 1270
-  server: 64.204.147.89
   servername: xmfhlpy.com
   tls: true
   type: vmess

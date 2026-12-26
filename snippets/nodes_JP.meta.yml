@@ -18,23 +18,6 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 日本4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: '!!str 772bef67'
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 日本1|@ripaojiedian
   network: ws
   port: 443
@@ -69,51 +52,47 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 日本5|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: '!!str 83fcd6d1'
-  server: 139.162.91.209
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
   name: 日本|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: '!!str 04bc2d25'
-  server: 139.162.91.235
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: '!!str b68f7194'
+  server: 45.63.127.213
   servername: itunes.apple.com
   tls: false
   type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   ws-opts:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 日本6|@ripaojiedian
+  name: 日本4|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '!!str 8cba9f8699227340'
+  server: 107.148.1.49
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 日本5|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
     public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
     short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.29
+  server: 172.81.96.32
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
 - alpn:
   - ''
   name: JP_speednode_0047
