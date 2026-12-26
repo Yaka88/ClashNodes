@@ -14,4 +14,3 @@ proxies:
   ws-opts:
     headers:
       Host: 6d0d3ct.se5.h1clayd.shop
-    path: '%2F'

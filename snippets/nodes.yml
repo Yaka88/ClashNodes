@@ -1,20 +1,40 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: IR_speednode_0035
+  name: '伊朗 V2CROSS.COM #2'
   network: tcp
-  port: 11371
-  server: 151.244.213.42
+  port: '11371'
+  server: 151.244.213.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: IR_speednode_0039
+  name: US_speednode_0292
+  network: tcp
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0025
+  network: tcp
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IT_speednode_0045
   network: tcp
   port: 11371
-  server: 151.244.213.24
+  server: 202.50.253.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -31,30 +51,20 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 北京市 惟译天创信息技术有限公司
-  network: tcp
-  port: 55590
-  server: hs.tkgcloud.cn
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
-- alterId: 0
-  cipher: auto
-  name: '美国 加州 #1'
+  name: IR_speednode_0033
   network: tcp
   port: 1270
-  server: 64.204.147.251
+  server: 151.242.20.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '伊朗 V2CROSS.COM #3'
+  name: '美国 加州 #3'
   network: tcp
-  port: '11371'
-  server: 151.244.213.33
+  port: 1270
+  server: 64.204.147.251
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -116,16 +126,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB_speednode_0025
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: GB_speednode_0026
   network: tcp
   port: 1270
@@ -166,10 +166,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: IR_speednode_0033
+  name: IR_speednode_0035
   network: tcp
-  port: 1270
-  server: 151.242.20.26
+  port: 11371
+  server: 151.244.213.42
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -200,6 +200,16 @@ proxies:
   network: tcp
   port: 11371
   server: 151.244.213.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0039
+  network: tcp
+  port: 11371
+  server: 151.244.213.24
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -240,16 +250,6 @@ proxies:
   network: tcp
   port: 11371
   server: 151.244.213.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: IT_speednode_0045
-  network: tcp
-  port: 11371
-  server: 202.50.253.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -370,16 +370,6 @@ proxies:
   network: tcp
   port: 11371
   server: 64.204.147.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0292
-  network: tcp
-  port: 1270
-  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess

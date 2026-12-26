@@ -1,6 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: US_speednode_0292
+  network: tcp
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: US_speednode_0293
   network: tcp
   port: 1270
@@ -11,7 +21,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '美国 加州 #1'
+  name: '美国 加州 #3'
   network: tcp
   port: 1270
   server: 64.204.147.251
@@ -63,16 +73,6 @@ proxies:
   network: tcp
   port: 11371
   server: 64.204.147.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0292
-  network: tcp
-  port: 1270
-  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
