@@ -1,26 +1,14 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: US_speednode_0292
+  name: '美国 加州 #1'
   network: tcp
   port: 1270
-  server: 64.204.147.53
+  server: 64.204.147.251
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国+罗德岛州普罗维登斯市布朗大学
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  server: 138.16.160.132
-  servername: ya.ru
-  tls: false
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
 - alterId: 0
   cipher: auto
   name: US_speednode_0293
@@ -31,12 +19,39 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: '!!str 495b02e4ce9bacd3'
+  server: 199.19.77.70
+  servername: da1c91t.es2.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  ws-opts:
+    headers:
+      Host: da1c91t.es2.hopnode.icu
+    path: '%2F'
 - alterId: 0
   cipher: auto
-  name: '美国 加州 #3'
+  name: US_speednode_0296
   network: tcp
   port: 1270
-  server: 64.204.147.251
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: US_speednode_0295
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -145,20 +160,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: US_speednode_0295
-  network: tcp
-  port: 11371
-  server: 64.204.147.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: US_speednode_0296
+  name: US_speednode_0292
   network: tcp
   port: 1270
-  server: 64.204.147.161
+  server: 64.204.147.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
