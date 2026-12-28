@@ -1,10 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 英国 V2CROSS.COM
+  name: 美国 加州
   network: tcp
   port: 1270
-  server: 82.153.62.171
+  server: 64.204.147.98
   servername: xmfhlpy.com
   tls: true
   type: vmess
