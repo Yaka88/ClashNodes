@@ -1,14 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 美国 加州
-  network: tcp
-  port: 1270
-  server: 64.204.147.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 美国5|@ripaojiedian
   network: tcp
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
@@ -17,16 +7,18 @@ proxies:
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: 美国4|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 173.232.186.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 台湾2|@ripaojiedian
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: '%2Fimages'
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002

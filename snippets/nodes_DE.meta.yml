@@ -12,3 +12,13 @@ proxies:
   tls: false
   type: vless
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
+- flow: xtls-rprx-vision
+  name: 德国|@ripaojiedian
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633

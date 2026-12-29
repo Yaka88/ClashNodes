@@ -1,30 +1,34 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 美国 加州
-  network: tcp
-  port: 1270
-  server: 64.204.147.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  flow: ''
-  name: 美国1|@ripaojiedian
-  network: ws
+  name: 美国+Xerox
+  network: xhttp
   port: 443
   reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: '!!str 5818adc3'
-  server: 172.233.129.172
-  servername: itunes.apple.com
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: '!!str f72d4a2c7cbbacb1'
+  server: 13.141.36.33
+  servername: 80cb66x.nl13.h1clayd.click
   tls: false
   type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   ws-opts:
     headers:
-      Host: itunes.apple.com
+      Host: 80cb66x.nl13.h1clayd.click
+    path: '%2Fd610f026b146'
+- client-fingerprint: firefox
+  flow: ''
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: 443
+  server: 151.101.1.242
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
@@ -85,16 +89,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 0
-  cipher: auto
-  name: 美国4|@ripaojiedian
+- flow: xtls-rprx-vision
+  name: 美国1|@ripaojiedian
   network: tcp
-  port: '1270'
-  server: 173.232.186.35
-  servername: xmfhlpy.com
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
 - alterId: 0
   cipher: auto
   name: US_speednode_0282
