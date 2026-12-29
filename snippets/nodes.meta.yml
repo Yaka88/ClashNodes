@@ -1,51 +1,4 @@
 proxies:
-- name: 瑞典+V2CROSS.COM
-  network: ws
-  port: 443
-  server: joyfuller-altruists.quick-cdn.net
-  servername: joyfuller-altruists.quick-cdn.net
-  tls: true
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: joyfuller-altruists.quick-cdn.net
-    path: '%2Fws'
-- name: '瑞典+V2CROSS.COM #1'
-  network: ws
-  port: 443
-  server: sparkling-gadabout.quick-cdn.net
-  servername: sparkling-gadabout.quick-cdn.net
-  tls: true
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-    path: '%2Fws'
-- name: 加拿大+魁北克省博阿努瓦OVH
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  skip-cert-verify: true
-  sni: vpn.local
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 南非+V2CROSS.COM
-  network: tcp
-  port: 9443
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: '4de271fe8843f745'
-  server: 45.194.66.117
-  servername: sirnichki.online
-  tls: false
-  type: vless
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
 - name: 美国+Xerox
   network: xhttp
   port: 443
@@ -62,36 +15,32 @@ proxies:
       Host: 80cb66x.nl13.h1clayd.click
     path: '%2Fd610f026b146'
 - client-fingerprint: firefox
-  name: 奥地利+V2CROSS.COM
+  name: 南非+V2CROSS.COM
   network: xhttp
-  port: 443
+  port: 10443
   reality-opts:
-    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
-    short-id: '6789f9d3'
-  server: 78.40.209.238
-  servername: sempre.moscow
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: '4de271fe8843f745'
+  server: 45.194.66.117
+  servername: sirnichki.online
   tls: false
   type: vless
-  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
   ws-opts:
-    headers:
-      Host: sempre.moscow
-    path: '%2F'
+    path: '%2F6ddc7f709c6ed61e'
 - client-fingerprint: firefox
-  flow: ''
-  name: 美国4|@ripaojiedian
-  network: ws
-  port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: true
-  tls: true
+  flow: xtls-rprx-vision
+  name: '南非+V2CROSS.COM #1'
+  network: tcp
+  port: 9443
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: '4de271fe8843f745'
+  server: 45.194.66.117
+  servername: sirnichki.online
+  tls: false
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-    path: '%2Fws'
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
@@ -420,6 +369,21 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: '%2Fimages'
+- client-fingerprint: firefox
+  flow: ''
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: 443
+  server: 151.101.1.242
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002

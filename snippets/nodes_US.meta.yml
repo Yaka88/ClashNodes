@@ -15,21 +15,6 @@ proxies:
     headers:
       Host: 80cb66x.nl13.h1clayd.click
     path: '%2Fd610f026b146'
-- client-fingerprint: firefox
-  flow: ''
-  name: 美国4|@ripaojiedian
-  network: ws
-  port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-    path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
   name: 美国|@ripaojiedian
@@ -99,6 +84,21 @@ proxies:
   tls: true
   type: vless
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
+- client-fingerprint: firefox
+  flow: ''
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: 443
+  server: 151.101.1.242
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'
 - alterId: 0
   cipher: auto
   name: US_speednode_0282
