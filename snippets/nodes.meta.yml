@@ -1,21 +1,118 @@
 proxies:
-- name: 美国+Xerox
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 443
+  server: epam.com
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  ws-opts:
+    headers:
+      Host: wallweb6.pages.dev
+    path: '%2F'
+- client-fingerprint: ios
+  name: 美国+Xerox
   network: xhttp
   port: 443
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: 'f72d4a2c7cbbacb1'
-  server: 13.141.36.33
-  servername: 80cb66x.nl13.h1clayd.click
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: '7b2b1a14a6e0630d'
+  server: 13.141.36.136
+  servername: fc82dfx.nl8.h1clayd.click
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   ws-opts:
-    headers:
-      Host: 80cb66x.nl13.h1clayd.click
-    path: '%2Fd610f026b146'
+    path: '%2F0616f2d729aa'
+- name: '美国+CloudFlare节点 #1'
+  network: ws
+  port: 443
+  server: epam.com
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
 - client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: 南非+V2CROSS.COM
+  network: tcp
+  port: 9443
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: '5df35bd583ca9bb0'
+  server: 45.194.66.124
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+- name: '美国+CloudFlare节点 #2'
+  network: ws
+  port: 443
+  server: 104.18.26.217
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  ws-opts:
+    headers:
+      Host: wallweb6.pages.dev
+    path: '%2Ffp%3Dchrome'
+- name: '美国+CloudFlare节点 #3'
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 172.66.47.18
+  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
+  type: trojan
+  ws-opts:
+    path: '%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560'
+- grpc-opts:
+    grpc-service-name: pl11grpc1212aa410b
+  name: 美国+加利福尼亚
+  network: grpc
+  port: 36443
+  reality-opts:
+    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
+    short-id: 'e0209def94ae5fa0'
+  server: 64.188.91.137
+  servername: plpl4354.skiki.pro
+  tls: false
+  type: vless
+  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
+- alpn:
+  - h2
+  - http/1.1
+  name: 美国+V2CROSS.COM
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: '%2Fconnect'
+- name: 俄罗斯+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 194.87.71.141
+  servername: cf-1rm.pages.dev
+  tls: true
+  type: vless
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+- name: 加拿大+魁北克省博阿努瓦OVH
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
+  type: hysteria2
+- client-fingerprint: firefox
+  name: '南非+V2CROSS.COM #1'
   network: xhttp
   port: 10443
   reality-opts:
@@ -28,19 +125,6 @@ proxies:
   uuid: 16390237-db45-4698-989e-51c12d9327ad
   ws-opts:
     path: '%2F6ddc7f709c6ed61e'
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '南非+V2CROSS.COM #1'
-  network: tcp
-  port: 9443
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: '4de271fe8843f745'
-  server: 45.194.66.117
-  servername: sirnichki.online
-  tls: false
-  type: vless
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
 - flow: ''
   name: 日本3|@ripaojiedian
   network: ws
