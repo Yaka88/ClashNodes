@@ -1,87 +1,20 @@
 proxies:
-- name: 美国+CloudFlare节点
-  network: ws
-  port: 443
-  server: epam.com
-  servername: wallweb6.pages.dev
-  tls: true
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  ws-opts:
-    headers:
-      Host: wallweb6.pages.dev
-    path: '%2F'
-- client-fingerprint: ios
+- client-fingerprint: chrome
   name: 美国+Xerox
   network: xhttp
   port: 443
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: '!!str 7b2b1a14a6e0630d'
-  server: 13.141.36.136
-  servername: fc82dfx.nl8.h1clayd.click
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: '!!str f72d4a2c7cbbacb1'
+  server: 13.141.36.33
+  servername: 80cb66x.nl13.h1clayd.click
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   ws-opts:
-    path: '%2F0616f2d729aa'
-- name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 443
-  server: epam.com
-  servername: wallweb6.pages.dev
-  tls: true
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-- name: '美国+CloudFlare节点 #2'
-  network: ws
-  port: 443
-  server: 104.18.26.217
-  servername: wallweb6.pages.dev
-  tls: true
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  ws-opts:
     headers:
-      Host: wallweb6.pages.dev
-    path: '%2Ffp%3Dchrome'
-- name: '美国+CloudFlare节点 #3'
-  network: ws
-  password: e7TTceggMwUMg+aFN:F4
-  port: 443
-  server: 172.66.47.18
-  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-  type: trojan
-  ws-opts:
-    path: '%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560'
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: pl11grpc1212aa410b
-  name: 美国+加利福尼亚
-  network: grpc
-  port: 36443
-  reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: '!!str e0209def94ae5fa0'
-  server: 64.188.91.137
-  servername: plpl4354.skiki.pro
-  tls: false
-  type: vless
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 美国+V2CROSS.COM
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  ws-opts:
-    path: '%2Fconnect'
+      Host: 80cb66x.nl13.h1clayd.click
+    path: '%2Fd610f026b146'
 - client-fingerprint: chrome
   flow: ''
   name: 美国|@ripaojiedian
@@ -99,14 +32,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 美国5|@ripaojiedian
-  network: tcp
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 22301
-  server: 38.106.19.247
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-  type: trojan
 - client-fingerprint: chrome
   flow: ''
   name: 美国2|@ripaojiedian
@@ -141,30 +66,22 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
-  name: 美国1|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: ''
-  name: 美国4|@ripaojiedian
+  name: 美国1|@ripaojiedian
   network: ws
   port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: true
-  tls: true
+  reality-opts:
+    public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg
+    short-id: '!!str d9624900'
+  server: 172.235.58.87
+  servername: itunes.apple.com
+  tls: false
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
   ws-opts:
     headers:
-      Host: anecdotal-part.video-streams.org
+      Host: itunes.apple.com
     path: '%2Fws'
 - alterId: 0
   cipher: auto

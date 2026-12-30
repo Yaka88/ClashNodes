@@ -1,146 +1,46 @@
 proxies:
-- name: 美国+CloudFlare节点
-  network: ws
+- name: 英国+桑德兰大学
+  network: xhttp
   port: 443
-  server: epam.com
-  servername: wallweb6.pages.dev
+  server: es1.efv.me
+  servername: es1.efv.me
   tls: true
   type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   ws-opts:
     headers:
-      Host: wallweb6.pages.dev
-    path: '%2F'
-- client-fingerprint: ios
-  name: 美国+Xerox
+      Host: es1.efv.me
+    path: '%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3'
+- flow: xtls-rprx-vision
+  name: 德国+V2CROSS.COM
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
+    short-id: 'fb3a5f2d4ca346ed'
+  server: 195.63.139.79
+  servername: books.blog-forme.ru
+  tls: false
+  type: vless
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  ws-opts:
+    headers:
+      Host: '%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI'
+- name: 美国+Xerox
   network: xhttp
   port: 443
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: '7b2b1a14a6e0630d'
-  server: 13.141.36.136
-  servername: fc82dfx.nl8.h1clayd.click
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: 'f72d4a2c7cbbacb1'
+  server: 13.141.36.33
+  servername: 80cb66x.nl13.h1clayd.click
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   ws-opts:
-    path: '%2F0616f2d729aa'
-- name: '美国+CloudFlare节点 #1'
-  network: ws
-  port: 443
-  server: epam.com
-  servername: wallweb6.pages.dev
-  tls: true
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 南非+V2CROSS.COM
-  network: tcp
-  port: 9443
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: '5df35bd583ca9bb0'
-  server: 45.194.66.124
-  servername: sirnichki.online
-  tls: false
-  type: vless
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-- name: '美国+CloudFlare节点 #2'
-  network: ws
-  port: 443
-  server: 104.18.26.217
-  servername: wallweb6.pages.dev
-  tls: true
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  ws-opts:
     headers:
-      Host: wallweb6.pages.dev
-    path: '%2Ffp%3Dchrome'
-- name: '美国+CloudFlare节点 #3'
-  network: ws
-  password: e7TTceggMwUMg+aFN:F4
-  port: 443
-  server: 172.66.47.18
-  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-  type: trojan
-  ws-opts:
-    path: '%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560'
-- grpc-opts:
-    grpc-service-name: pl11grpc1212aa410b
-  name: 美国+加利福尼亚
-  network: grpc
-  port: 36443
-  reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: 'e0209def94ae5fa0'
-  server: 64.188.91.137
-  servername: plpl4354.skiki.pro
-  tls: false
-  type: vless
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-- alpn:
-  - h2
-  - http/1.1
-  name: 美国+V2CROSS.COM
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  ws-opts:
-    path: '%2Fconnect'
-- name: 俄罗斯+V2CROSS.COM
-  network: ws
-  port: 443
-  server: 194.87.71.141
-  servername: cf-1rm.pages.dev
-  tls: true
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-- name: 加拿大+魁北克省博阿努瓦OVH
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  skip-cert-verify: true
-  sni: vpn.local
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  name: '南非+V2CROSS.COM #1'
-  network: xhttp
-  port: 10443
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: '4de271fe8843f745'
-  server: 45.194.66.117
-  servername: sirnichki.online
-  tls: false
-  type: vless
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
-  ws-opts:
-    path: '%2F6ddc7f709c6ed61e'
-- flow: ''
-  name: 日本3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: 'db1a5f5e'
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
+      Host: 80cb66x.nl13.h1clayd.click
+    path: '%2Fd610f026b146'
 - flow: ''
   name: 美国|@ripaojiedian
   network: ws
@@ -153,30 +53,6 @@ proxies:
   tls: false
   type: vless
   uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- name: 美国5|@ripaojiedian
-  network: tcp
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 22301
-  server: 38.106.19.247
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-  type: trojan
-- flow: ''
-  name: 日本|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: 'b68f7194'
-  server: 45.63.127.213
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -197,18 +73,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
-  name: 德国2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: 'ed01ae834922b965'
-  server: 47.254.173.61
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
 - flow: ''
   name: 美国3|@ripaojiedian
   network: ws
@@ -225,158 +89,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
-  name: 加拿大|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-- flow: xtls-rprx-vision
-  name: 美国1|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
-- flow: xtls-rprx-vision
-  name: 日本2|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
-- flow: xtls-rprx-vision
-  name: 香港2|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
-- flow: xtls-rprx-vision
-  name: 日本1|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
-- flow: xtls-rprx-vision
-  name: 台湾|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
-- flow: xtls-rprx-vision
-  name: 俄罗斯|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223
-- flow: xtls-rprx-vision
-  name: 新加坡|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
-- flow: xtls-rprx-vision
-  name: 越南|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
-- flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
-- flow: xtls-rprx-vision
-  name: 英国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-- flow: xtls-rprx-vision
-  name: 法国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-- flow: xtls-rprx-vision
-  name: 德国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
-- flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
-- flow: xtls-rprx-vision
-  name: 香港3|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: 'c6b71ca78e0b8edf'
-  server: 191.223.39.187
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
 - flow: ''
   name: 日本4|@ripaojiedian
   network: ws
@@ -393,8 +105,88 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
+- flow: ''
+  name: 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4
+    short-id: 'debe61d6'
+  server: 45.76.207.73
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 日本1|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: '9dde1fdb'
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 日本2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: 'db1a5f5e'
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 日本3|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: n9FxdAN2dj1T8ClBd79XEraxi_i9_KJuP-c89IAfujY
+    short-id: 'd41fc650'
+  server: 139.162.90.40
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 11e7d5a9-f018-45e7-8596-40310de58605
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
   name: 日本5|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU
+    short-id: '02c57647'
+  server: 139.162.116.131
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 97fd035c-1158-47f4-bc36-3f90f4e907fd
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: xtls-rprx-vision
+  name: 日本6|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -404,9 +196,37 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
+  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
+- flow: ''
+  name: 美国1|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg
+    short-id: 'd9624900'
+  server: 172.235.58.87
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
 - flow: xtls-rprx-vision
-  name: 韩国2|@ripaojiedian
+  name: 香港2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: 'c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+- flow: xtls-rprx-vision
+  name: 韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -416,7 +236,19 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+- flow: xtls-rprx-vision
+  name: 台湾|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '664f6c2dcbea3b3d'
+  server: 104.192.82.52
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
 - flow: xtls-rprx-vision
   name: 新加坡2|@ripaojiedian
   network: tcp
@@ -428,46 +260,7 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
-- flow: ''
-  name: 新加坡3|@ripaojiedian
-  network: ws
-  port: 20499
-  server: 129.150.32.12
-  tls: false
-  type: vless
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: '%2F'
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
-- client-fingerprint: firefox
-  flow: ''
-  name: 美国4|@ripaojiedian
-  network: ws
-  port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-    path: '%2Fws'
+  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002
