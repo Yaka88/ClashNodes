@@ -1,20 +1,40 @@
 proxies:
 - client-fingerprint: chrome
-  name: 美国+Xerox
-  network: xhttp
-  port: 443
+  name: 美国+纽约(Prudential)
+  network: tcp
+  port: 35947
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: '!!str f72d4a2c7cbbacb1'
-  server: 13.141.36.33
-  servername: 80cb66x.nl13.h1clayd.click
+    public-key: l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0
+    short-id: '!!str d480ba37937d80e2'
+  server: 48.102.40.143
+  servername: www.cloudflare.com
   tls: false
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: '!!str ddb96e4b4dc953d5'
+  server: 143.203.216.2
+  servername: max.ru
+  tls: false
+  type: vless
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 443
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  tls: true
+  type: vless
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
   ws-opts:
     headers:
-      Host: 80cb66x.nl13.h1clayd.click
-    path: '%2Fd610f026b146'
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+    path: '%2Fvless'
 - client-fingerprint: chrome
   flow: ''
   name: 美国|@ripaojiedian
