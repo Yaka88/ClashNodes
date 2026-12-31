@@ -1,1 +1,14 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 法国+AMEN网络
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
+    short-id: '!!str 7c41e6ab7c162a95'
+  server: 85.10.147.85
+  servername: vk.ru
+  tls: false
+  type: vless
+  uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f

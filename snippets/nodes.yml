@@ -1,15 +1,4 @@
 proxies:
-- alpn:
-  - http/1.1
-  name: 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公...
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 8443
-  server: 108.62.160.192
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-  ws-opts:
-    path: '%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560'
 - name: 台湾2|@ripaojiedian
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
