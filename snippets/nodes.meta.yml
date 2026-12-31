@@ -1,41 +1,115 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 新西兰 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- grpc-opts:
-    grpc-service-name: grpc
-  name: 巴西+V2CROSS.COM
-  network: grpc
+- client-fingerprint: edge
+  name: 美国+CloudFlare节点
+  network: ws
   port: 2053
-  reality-opts:
-    public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
-    short-id: 'a1b2c3d4e5f6a7b8'
-  server: 177.202.71.199
-  servername: www.asus.com
-  tls: false
+  server: 104.26.6.109
+  servername: pilot4f8f.pages.dev
+  tls: true
   type: vless
-  uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
-- name: 美国+纽约(Prudential)
-  network: tcp
-  port: 35947
-  reality-opts:
-    public-key: l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0
-    short-id: 'd480ba37937d80e2'
-  server: 48.102.40.143
-  servername: www.cloudflare.com
-  tls: false
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+    path: '%2Ffp%3Dchrome'
+- name: '美国+CloudFlare节点 #1'
+  network: ws
+  port: 443
+  server: snowflake.com
+  servername: wallweb-4ez.pages.dev
+  tls: true
   type: vless
-  uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+    path: '%2F'
+- name: 俄罗斯+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 194.87.71.141
+  servername: cf-1rm.pages.dev
+  tls: true
+  type: vless
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  ws-opts:
+    headers:
+      Host: cf-1rm.pages.dev
+    path: '%2Fflow%3D-udp443'
+- name: '美国+CloudFlare节点 #2'
+  network: ws
+  port: 2053
+  server: 104.17.158.188
+  servername: pilot4f8f.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+    path: '%2F'
+- name: 美国+加利福尼亚州洛杉矶QuadraNet数据中心
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: '美国+CloudFlare节点 #3'
+  network: ws
+  port: 443
+  server: spsudu.pages.dev
+  servername: spsudu.pages.dev
+  tls: true
+  type: vless
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  ws-opts:
+    headers:
+      Host: spsudu.pages.dev
+    path: '%2F'
+- alpn:
+  - http/1.1
+  name: '巴西圣保罗+CloudFlare节点 #1'
+  network: ws
+  port: 443
+  server: 188.114.96.9
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+  tls: true
+  type: vless
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  ws-opts:
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+    path: '%2Fvl%2F9yvcoLdzdOXLUYfH7r5gwJhu1CHrj'
+- name: '美国+CloudFlare节点 #4'
+  network: ws
+  port: 443
+  server: spacex.com
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  ws-opts:
+    headers:
+      Host: wallweb6.pages.dev
+    path: '%2F'
+- alpn:
+  - h2
+  - http/1.1
+  name: 美国+V2CROSS.COM
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: '%2Fconnect'
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
+  name: '美国+V2CROSS.COM #1'
   network: tcp
   port: 8443
   reality-opts:
@@ -46,17 +120,94 @@ proxies:
   tls: false
   type: vless
   uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-- name: 美国+CloudFlare节点
+- name: '美国+CloudFlare节点 #5'
   network: ws
-  port: 443
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 2096
+  server: 104.26.14.111
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
   tls: true
   type: vless
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   ws-opts:
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-    path: '%2Fvless'
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: 美国+华盛顿州西雅图Hostwinds公司
+  network: ws
+  port: 443
+  server: 104.168.152.26
+  servername: cf-1rm.pages.dev
+  tls: true
+  type: vless
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 南非+V2CROSS.COM
+  network: tcp
+  port: 9443
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: '5df35bd583ca9bb0'
+  server: 45.194.66.124
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+- name: '美国+CloudFlare节点 #6'
+  network: ws
+  port: 2096
+  server: 104.17.145.145
+  servername: mohammad38526.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: mohammad38526.pages.dev
+    path: '%2F'
+- name: '美国+CloudFlare节点 #10'
+  network: ws
+  port: 443
+  server: 104.18.26.217
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  ws-opts:
+    headers:
+      Host: wallweb6.pages.dev
+    path: '%2Ffp%3Dchrome'
+- alpn:
+  - http/1.1
+  name: 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公...
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 8443
+  server: 108.62.160.192
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    path: '%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560'
+- name: '美国+CloudFlare节点 #8'
+  network: ws
+  port: 443
+  server: 104.18.26.217
+  servername: wallweb6.pages.dev
+  tls: true
+  type: vless
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+- name: '美国+CloudFlare节点 #9'
+  network: ws
+  port: 2096
+  server: 172.67.74.177
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  ws-opts:
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
 - flow: ''
   name: 美国|@ripaojiedian
   network: ws
@@ -201,18 +352,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- flow: xtls-rprx-vision
-  name: 日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '8cba9f8699227340'
-  server: 107.148.1.50
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
 - flow: ''
   name: 美国1|@ripaojiedian
   network: ws
@@ -230,7 +369,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: xtls-rprx-vision
-  name: 香港2|@ripaojiedian
+  name: 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -240,19 +379,52 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  flow: ''
+  name: 香港2|@ripaojiedian
+  network: ws
   port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: 'bd4d01addd9e9d51'
-  server: 107.149.126.51
-  servername: www.17173.com
-  tls: false
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
   type: vless
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'
+- client-fingerprint: firefox
+  flow: ''
+  name: 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
 - flow: xtls-rprx-vision
   name: 台湾|@ripaojiedian
   network: tcp
@@ -264,9 +436,35 @@ proxies:
   servername: www.apple.com
   tls: false
   type: vless
-  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
+- alterId: 0
+  cipher: auto
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: '443'
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  tls: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - flow: xtls-rprx-vision
-  name: 新加坡2|@ripaojiedian
+  name: 新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -276,7 +474,37 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- client-fingerprint: firefox
+  flow: ''
+  name: 美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: ''
+  name: 日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: '%2F'
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002

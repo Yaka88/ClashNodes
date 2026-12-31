@@ -1,14 +1,41 @@
 proxies:
+- alpn:
+  - http/1.1
+  name: 美国+亚利桑那州马里科帕县菲尼克斯市Nobis技术集团有限公...
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 8443
+  server: 108.62.160.192
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    path: '%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560'
+- name: 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: '%2Fimages'
 - alterId: 0
   cipher: auto
-  name: 新西兰 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: '443'
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
   name: CH_speednode_0002
