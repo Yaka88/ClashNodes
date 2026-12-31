@@ -1,26 +1,17 @@
 proxies:
-- name: 美国+科罗拉多州NTT(美国)通信公司
-  network: tcp
-  port: 443
-  server: 216.167.115.108
-  servername: tt.hysenvedio.top
-  tls: true
-  type: vless
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 美国+V2CROSS.COM
-  network: xhttp
+  network: tcp
   port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
+  reality-opts:
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: '!!str ddb96e4b4dc953d5'
+  server: 143.203.216.2
+  servername: max.ru
+  tls: false
   type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  ws-opts:
-    path: '%2Fconnect'
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
 - client-fingerprint: chrome
   flow: ''
   name: 美国|@ripaojiedian
