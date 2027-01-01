@@ -1,79 +1,70 @@
 proxies:
+- flow: xtls-rprx-vision
+  name: 美国+V2CROSS.COM
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 68.67.199.70
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
-  name: 法国+V2CROSS.COM
+  name: '美国+V2CROSS.COM #1'
   network: xhttp
-  port: 8444
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
   tls: true
   type: vless
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: '%2Fconnect'
+- alpn:
+  - h2
+  name: 法国+OVH
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
   ws-opts:
     headers:
-      Host: ru-366-72e2.tunel-to-russia.site
-    path: '%2Fxh'
-- name: 美国+CloudFlare节点
-  network: ws
-  port: 443
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  tls: true
+      Host: drdrqex.omegagr.online
+    path: '%2Forbit%2F23eeb53b95f6d87647c427f667c60530'
+- flow: xtls-rprx-vision
+  name: 罗马尼亚+V2CROSS.COM
+  network: tcp
+  port: 858
+  reality-opts:
+    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
+    short-id: 'b25fad35f7a026d8'
+  server: 81.180.93.162
+  servername: mobile.telekom.ro
+  tls: false
   type: vless
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
   ws-opts:
-    path: '%2Fvless'
-- client-fingerprint: random
-  flow: xtls-rprx-vision
+    headers:
+      Host: '%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI'
+- flow: xtls-rprx-vision
   name: 美国+华盛顿Cogent通信公司
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 38.91.100.217
+  server: 38.91.106.78
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 伊朗 V2CROSS.COM
-  network: tcp
-  port: 11371
-  server: 31.56.102.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 印度尼西亚+V2CROSS.COM
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4
-    short-id: '1357c0a9ac12743a'
-  server: 180.131.145.30
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: 53bda1a6-82d2-44e1-a1fe-47b9065e96bc
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
-    short-id: 'ddb96e4b4dc953d5'
-  server: 143.203.216.2
-  servername: max.ru
-  tls: false
-  type: vless
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
 - flow: ''
   name: 美国|@ripaojiedian
   network: ws

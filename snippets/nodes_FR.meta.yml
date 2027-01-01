@@ -1,17 +1,16 @@
 proxies:
 - alpn:
   - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 法国+V2CROSS.COM
+  client-fingerprint: chrome
+  name: 法国+OVH
   network: xhttp
-  port: 8444
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
   tls: true
   type: vless
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
   ws-opts:
     headers:
-      Host: ru-366-72e2.tunel-to-russia.site
-    path: '%2Fxh'
+      Host: drdrqex.omegagr.online
+    path: '%2Forbit%2F23eeb53b95f6d87647c427f667c60530'
