@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 法国+V2CROSS.COM
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
+  tls: true
+  type: vless
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  ws-opts:
+    headers:
+      Host: ru-366-72e2.tunel-to-russia.site
+    path: '%2Fxh'
