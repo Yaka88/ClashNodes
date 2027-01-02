@@ -1,6 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: 美国 华盛顿Cogent通信公司
+  network: tcp
+  port: 1270
+  server: 38.91.100.217
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 美国4|@ripaojiedian
   network: ws
   port: '443'
