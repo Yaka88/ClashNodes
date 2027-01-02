@@ -1,32 +1,57 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 68.67.199.70
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '美国+V2CROSS.COM #1'
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
+- name: 美国+加利福尼亚州洛杉矶QuadraNet数据中心
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
   tls: true
   type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  ws-opts:
-    path: '%2Fconnect'
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
 - client-fingerprint: chrome
+  name: 美国+CloudFlare节点
+  network: ws
+  port: 2096
+  server: 172.67.74.177
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  ws-opts:
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: '美国+CloudFlare节点 #1'
+  network: ws
+  port: 2087
+  server: 104.16.205.122
+  servername: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  name: '美国+CloudFlare节点 #2'
+  network: ws
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  ws-opts:
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: '美国+CloudFlare节点 #3'
+  network: ws
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+- client-fingerprint: random
   flow: xtls-rprx-vision
   name: 美国+华盛顿Cogent通信公司
   network: tcp
@@ -34,62 +59,91 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 38.91.106.78
+  server: 38.91.100.217
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国|@ripaojiedian
+- name: '美国+CloudFlare节点 #4'
   network: ws
-  port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: '!!str 4bf84b30'
-  server: 172.235.51.71
-  servername: itunes.apple.com
-  tls: false
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
   type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
 - client-fingerprint: chrome
-  flow: ''
-  name: 美国2|@ripaojiedian
+  name: '美国+CloudFlare节点 #5'
   network: ws
-  port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: '!!str 0c2ca327'
-  server: 172.235.50.209
-  servername: itunes.apple.com
-  tls: false
+  port: 2096
+  server: 172.64.153.109
+  servername: mohammad38526.pages.dev
+  tls: true
   type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 美国3|@ripaojiedian
+      Host: mohammad38526.pages.dev
+    path: '%2F'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '美国+CloudFlare节点 #6'
   network: ws
   port: 443
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: '!!str 9ff1b261'
-  server: 172.233.137.94
-  servername: itunes.apple.com
-  tls: false
+  server: 104.26.0.1
+  servername: ezaccess-project-f62c30.pages.dev
+  tls: true
   type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
+      Host: ezaccess-project-f62c30.pages.dev
+    path: '%2FeyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3D'
+- client-fingerprint: firefox
+  name: 美国+V2CROSS.COM
+  network: xhttp
+  port: 10443
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: '!!str 5df35bd583ca9bb0'
+  server: 135.126.114.57
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  ws-opts:
+    path: '%2F5c38d3715a329fcb'
+- client-fingerprint: chrome
+  name: '美国+加利福尼亚州洛杉矶QuadraNet数据中心 #1'
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v5-4b5.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '美国+CloudFlare节点 #7'
+  network: ws
+  port: 2053
+  server: 104.17.145.145
+  servername: pilot4f8f.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+    path: '%2F'
 - client-fingerprint: chrome
   flow: ''
   name: 美国1|@ripaojiedian

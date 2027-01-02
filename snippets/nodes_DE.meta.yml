@@ -1,1 +1,18 @@
-proxies: []
+proxies:
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  flow: ''
+  name: 德国|@ripaojiedian
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-ws'

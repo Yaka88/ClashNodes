@@ -1,118 +1,227 @@
 proxies:
 - flow: xtls-rprx-vision
-  name: 美国+V2CROSS.COM
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 68.67.199.70
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  - http/1.1
-  name: '美国+V2CROSS.COM #1'
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  ws-opts:
-    path: '%2Fconnect'
-- alpn:
-  - h2
-  name: 法国+OVH
-  network: xhttp
-  port: 8443
-  server: drdrqex.omegagr.online
-  servername: drdrqex.omegagr.online
-  tls: true
-  type: vless
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  ws-opts:
-    headers:
-      Host: drdrqex.omegagr.online
-    path: '%2Forbit%2F23eeb53b95f6d87647c427f667c60530'
-- flow: xtls-rprx-vision
-  name: 罗马尼亚+V2CROSS.COM
+  name: 法国+AMEN网络
   network: tcp
-  port: 858
+  port: 443
   reality-opts:
-    public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE
-    short-id: 'b25fad35f7a026d8'
-  server: 81.180.93.162
-  servername: mobile.telekom.ro
+    public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
+    short-id: '7c41e6ab7c162a95'
+  server: 85.10.147.85
+  servername: vk.ru
   tls: false
   type: vless
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+  uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
+- name: 美国+加利福尼亚州洛杉矶QuadraNet数据中心
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 美国+CloudFlare节点
+  network: ws
+  port: 2096
+  server: 172.67.74.177
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   ws-opts:
     headers:
-      Host: '%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI'
-- flow: xtls-rprx-vision
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- client-fingerprint: firefox
+  name: 乌克兰+V2CROSS.COM
+  network: ws
+  port: 8443
+  server: 2.58.104.10
+  servername: guy.guyubai.dpdns.org
+  tls: true
+  type: vless
+  uuid: c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7
+  ws-opts:
+    headers:
+      Host: guy.guyubai.dpdns.org
+    path: '%2Fpyip%3D162.158.218.160'
+- name: '美国+CloudFlare节点 #1'
+  network: ws
+  port: 2087
+  server: 104.16.205.122
+  servername: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+    path: '%2F'
+- client-fingerprint: firefox
+  name: '美国+CloudFlare节点 #2'
+  network: ws
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  ws-opts:
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: '美国+CloudFlare节点 #3'
+  network: ws
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  type: vless
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+- client-fingerprint: random
+  flow: xtls-rprx-vision
   name: 美国+华盛顿Cogent通信公司
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 38.91.106.78
+  server: 38.91.100.217
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- flow: ''
-  name: 美国|@ripaojiedian
+- name: '美国+CloudFlare节点 #4'
   network: ws
-  port: 443
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: '4bf84b30'
-  server: 172.235.51.71
-  servername: itunes.apple.com
-  tls: false
+  port: 2096
+  server: 104.19.45.16
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
   type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 美国2|@ripaojiedian
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: '%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco'
+- name: '美国+CloudFlare节点 #5'
   network: ws
-  port: 443
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: '0c2ca327'
-  server: 172.235.50.209
-  servername: itunes.apple.com
-  tls: false
+  port: 2096
+  server: 172.64.153.109
+  servername: mohammad38526.pages.dev
+  tls: true
   type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 美国3|@ripaojiedian
+      Host: mohammad38526.pages.dev
+    path: '%2F'
+- name: 巴西圣保罗+CloudFlare节点
   network: ws
-  port: 443
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: '9ff1b261'
-  server: 172.233.137.94
-  servername: itunes.apple.com
+  port: 80
+  server: 188.114.97.6
   tls: false
   type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  uuid: e89f9d3c-d924-4684-ad0e-a1e9d8c780e7
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
+      Host: unnes.ac.id.r3xxe.eu.cc
+    path: '%2Fsg-amz'
+- alpn:
+  - http/1.1
+  name: '美国+CloudFlare节点 #6'
+  network: ws
+  port: 443
+  server: 104.26.0.1
+  servername: ezaccess-project-f62c30.pages.dev
+  tls: true
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  ws-opts:
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+    path: '%2FeyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3D'
+- name: 香港+数掘科技gfvps.cn数据中心
+  network: ws
+  port: 443
+  server: 27.50.49.104
+  servername: vless2-8vx.pages.dev
+  tls: true
+  type: vless
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  ws-opts:
+    headers:
+      Host: vless2-8vx.pages.dev
+    path: '%2F'
+- name: 香港+ThinkDream数据中心
+  network: ws
+  port: 443
+  server: 27.50.48.8
+  servername: vless2-8vx.pages.dev
+  tls: true
+  type: vless
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '巴西圣保罗+CloudFlare节点 #1'
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: ezaccess-project-f62c30.pages.dev
+  tls: true
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  ws-opts:
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+    path: '%2FeyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3D'
+- client-fingerprint: firefox
+  name: 美国+V2CROSS.COM
+  network: xhttp
+  port: 10443
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: '5df35bd583ca9bb0'
+  server: 135.126.114.57
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  ws-opts:
+    path: '%2F5c38d3715a329fcb'
+- name: 荷兰+V2CROSS.COM
+  network: ws
+  port: 443
+  server: 188.164.248.110
+  servername: imanvipreserved.pages.dev
+  tls: true
+  type: vless
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  ws-opts:
+    headers:
+      Host: imanvipreserved.pages.dev
+    path: '%2F'
+- name: '美国+加利福尼亚州洛杉矶QuadraNet数据中心 #1'
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v5-4b5.pages.dev
+    path: '%2F'
+- name: '美国+CloudFlare节点 #7'
+  network: ws
+  port: 2053
+  server: 104.17.145.145
+  servername: pilot4f8f.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+    path: '%2F'
 - flow: ''
   name: 日本4|@ripaojiedian
   network: ws
@@ -254,54 +363,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: 'c6b71ca78e0b8edf'
-  server: 191.223.39.205
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-- flow: xtls-rprx-vision
-  name: 日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '6fe1b8edbe2e29e7'
-  server: 172.81.96.16
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
-- flow: xtls-rprx-vision
-  name: 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: 'bd4d01addd9e9d51'
-  server: 107.149.126.51
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
-- flow: xtls-rprx-vision
-  name: 台湾|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: '664f6c2dcbea3b3d'
-  server: 104.192.82.14
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
 - alterId: 0
   cipher: auto
   name: 美国5|@ripaojiedian
@@ -316,3 +377,62 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  flow: ''
+  name: 德国|@ripaojiedian
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-ws'
+- flow: ''
+  name: 加拿大|@ripaojiedian
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'
+- flow: ''
+  name: 🇬🇧 英国|@ripaojiedian
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: '%2Fapi'
+- flow: ''
+  name: 马来西亚|@ripaojiedian
+  network: ws
+  port: 443
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: '%2Fws'

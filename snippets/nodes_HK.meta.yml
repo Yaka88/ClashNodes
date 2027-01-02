@@ -1,14 +1,21 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 香港|@ripaojiedian
-  network: tcp
+- name: 香港+数掘科技gfvps.cn数据中心
+  network: ws
   port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.205
-  servername: www.17173.com
-  tls: false
+  server: 27.50.49.104
+  servername: vless2-8vx.pages.dev
+  tls: true
   type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  ws-opts:
+    headers:
+      Host: vless2-8vx.pages.dev
+    path: '%2F'
+- name: 香港+ThinkDream数据中心
+  network: ws
+  port: 443
+  server: 27.50.48.8
+  servername: vless2-8vx.pages.dev
+  tls: true
+  type: vless
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123

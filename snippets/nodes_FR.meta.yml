@@ -1,16 +1,14 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 法国+OVH
-  network: xhttp
-  port: 8443
-  server: drdrqex.omegagr.online
-  servername: drdrqex.omegagr.online
-  tls: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 法国+AMEN网络
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
+    short-id: '!!str 7c41e6ab7c162a95'
+  server: 85.10.147.85
+  servername: vk.ru
+  tls: false
   type: vless
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  ws-opts:
-    headers:
-      Host: drdrqex.omegagr.online
-    path: '%2Forbit%2F23eeb53b95f6d87647c427f667c60530'
+  uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
